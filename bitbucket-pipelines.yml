@@ -1,0 +1,38 @@
+image: node:20
+pipelines:
+  branches:
+    master:
+      - step:
+          name: Build
+          caches:
+            - node
+          script:
+            - npm install -f
+            - npm run build
+          artifacts:
+            - dist/**
+      - step:
+          name: Prepare Build Directory
+          script:
+            - |
+              ssh $USER@$SERVER << 'EOF'
+                echo "Removing old build folder..."
+                sudo rm -rf /var/www/html/utrav/utravnestjs/dist
+                echo "Creating new build folder..."
+                sudo mkdir /var/www/html/utrav/utravnestjs/dist
+                echo "Setting folder permissions..."
+                sudo chmod 777 /var/www/html/utrav/utravnestjs/dist
+              EOF
+      - step:
+          name: Deploy artifacts using SCP to PROD
+          deployment: production
+          script:
+            - pipe: atlassian/rsync-deploy:0.3.2
+              variables:
+                USER: $USER
+                SERVER: $SERVER
+                REMOTE_PATH: '/var/www/html/utrav/utravnestjs/dist'
+                LOCAL_PATH: 'dist/*'
+                EXTRA_ARGS: "--archive --compress --delete"
+            - echo "Pm2 restart"
+            - ssh $USER@$SERVER "pm2 restart utravnestjs"

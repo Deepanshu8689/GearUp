@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <style>
+        @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+
+        body {
+            font-family: "Inter", sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #fff;
+            color: #111;
+        }
+
+        /* HEADER */
+        .header {
+            background: linear-gradient(135deg, #111, #333);
+            padding: 40px 50px;
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .company {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .company-logo {
+            height: 45px;
+            width: 45px;
+            border-radius: 10px;
+            background: #fff;
+            padding: 4px;
+        }
+
+        .company-name {
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        .title {
+            font-size: 26px;
+            font-weight: 600;
+        }
+
+        /* SECTION */
+        .section {
+            padding: 30px 50px;
+        }
+
+        /* DRIVER INFO */
+        .driver-info {
+            background: #fafafa;
+            padding: 20px 25px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            box-shadow: 0 0 4px rgba(0, 0, 0, 0.08);
+        }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: #444;
+            width: 40%;
+        }
+
+        .info-value {
+            width: 60%;
+            text-align: right;
+        }
+
+        /* WEEK CARDS */
+        .card {
+            background: #fafafa;
+            padding: 0;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            box-shadow: 0 0 4px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+
+        .card-header {
+            background: #333;
+            color: #fff;
+            padding: 12px 20px;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .card-content {
+            padding: 20px 25px;
+        }
+
+        .row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .label {
+            font-weight: 600;
+            color: #444;
+            width: 45%;
+        }
+
+        .value {
+            width: 55%;
+            text-align: right;
+        }
+
+        /* FOOTER */
+        .footer {
+            margin-top: 40px;
+            padding: 30px 50px;
+            font-size: 12px;
+            color: #777;
+            text-align: center;
+            border-top: 1px solid #eaeaea;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="company">
+            <img src="https://demoprojectsbucket.sgp1.digitaloceanspaces.com/uploads/icon-192.png"
+                class="company-logo" />
+            <div class="company-name">Utrav</div>
+        </div>
+        <div class="title">Overall Payout Summary</div>
+    </div>
+
+    <!-- DRIVER DETAILS -->
+    <div class="section">
+        <div class="driver-info">
+            <div class="info-row">
+                <div class="info-label">Driver Name</div>
+                <div class="info-value">{{driver_name}}</div>
+            </div>
+            <div class="info-row">
+                <div class="info-label">Phone Number</div>
+                <div class="info-value">{{driver_phone}}</div>
+            </div>
+            <div class="info-row">
+                <div class="info-label">Email</div>
+                <div class="info-value">{{driver_email}}</div>
+            </div>
+            <div class="info-row">
+                <div class="info-label">Created On</div>
+                <div class="info-value">{{created_at}}</div>
+            </div>
+        </div>
+
+        <div class="card">
+
+            <!-- Card Body -->
+            <div class="card-content">
+
+                <div class="row">
+                    <div class="label">Trips</div>
+                    <div class="value">{{no_of_trips}}</div>
+                </div>
+
+                <div class="row">
+                    <div class="label">Trips Amount</div>
+                    <div class="value">{{currency_symbol}}{{total_trips_amount}}</div>
+                </div>
+
+                <div class="row">
+                    <div class="label">Tips From Rider</div>
+                    <div class="value">{{currency_symbol}}{{tips_from_rider}}</div>
+                </div>
+
+                <div class="row">
+                    <div class="label">Tax Amount</div>
+                    <div class="value">{{currency_symbol}}{{total_tax_amount}}</div>
+                </div>
+
+                <div class="row">
+                    <div class="label">App Commission</div>
+                    <div class="value">{{currency_symbol}}{{app_commission}}</div>
+                </div>
+
+                <div class="row">
+                    <div class="label">Cash You Have</div>
+                    <div class="value">{{currency_symbol}}{{cash_you_have}}</div>
+                </div>
+
+
+                <div class="row">
+                    <div class="label">You Need To Pay</div>
+                    <div class="value">{{currency_symbol}}{{you_need_to_pay}}</div>
+                </div>
+
+                <div class="row">
+                    <div class="label">Total Earnings</div>
+                    <div class="value">{{currency_symbol}}{{total_amount_to_be_paid}}</div>
+                </div>
+
+                {{!-- <div class="row">
+                    <div class="label">Status</div>
+                    <div class="value">{{payment_status}}</div>
+                </div> --}}
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <strong>Thank you for driving with Utrav.</strong><br />
+        Support: info@henceforthsolutions.com
+    </div>
+
+</body>
+
+</html>

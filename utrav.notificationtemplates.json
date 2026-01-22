@@ -1,0 +1,1230 @@
+[
+  {
+    "key": "DRIVER_REQUEST_REJECTED",
+    "english": {
+      "title": "Admin",
+      "body": "Your account has been rejected by the admin. For more clarity, Please contact support."
+    },
+    "hindi": {
+      "title": "एडमिन",
+      "body": "आपका खाता एडमिन द्वारा अस्वीकार कर दिया गया है। अधिक जानकारी के लिए कृपया सहायता टीम से संपर्क करें।"
+    },
+    "kannada": {
+      "title": "ಆಡ್ಮಿನ್",
+      "body": "ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಆಡ್ಮಿನ್ ನಿರಾಕರಿಸಿದ್ದಾರೆ. ಹೆಚ್ಚಿನ ಸ್ಪಷ್ಟತೆಗಾಗಿ, ದಯವಿಟ್ಟು ಬೆಂಬಲ ತಂಡವನ್ನು ಸಂಪರ್ಕಿಸಿ."
+    },
+    "tamil": {
+      "title": "நிர்வாகி",
+      "body": "உங்கள் கணக்கு நிர்வாகியால் நிராகரிக்கப்பட்டது. மேலும் விளக்கத்திற்கு, ஆதரவு குழுவை தொடர்பு கொள்ளவும்."
+    },
+    "telugu": {
+      "title": "అడ్మిన్",
+      "body": "మీ ఖాతా అడ్మిన్ చేత తిరస్కరించబడింది. మరిన్ని వివరాల కోసం, దయచేసి సపోర్ట్ టీమ్‌ను సంప్రదించండి."
+    },
+    "marathi": {
+      "title": "अॅडमिन",
+      "body": "तुमचे खाते अॅडमिनने नाकारले आहे. अधिक स्पष्टतेसाठी, कृपया सपोर्ट टीमशी संपर्क साधा."
+    },
+    "odia": {
+      "title": "ଆଡମିନ୍",
+      "body": "ଆପଣଙ୍କ ଆକାଉଣ୍ଟ ଆଡମିନ୍ ଦ୍ୱାରା ପ୍ରତ୍ୟାଖ୍ୟାନ କରାଯାଇଛି। ଅଧିକ ସ୍ପଷ୍ଟତା ପାଇଁ ଦୟାକରି ସପୋର୍ଟ ଟିମ୍ ସହ ଯୋଗାଯୋଗ କରନ୍ତୁ।"
+    },
+    "bengali": {
+      "title": "অ্যাডমিন",
+      "body": "আপনার অ্যাকাউন্ট অ্যাডমিন দ্বারা প্রত্যাখ্যান করা হয়েছে। আরও স্পষ্টতার জন্য, দয়া করে সাপোর্ট টিমের সাথে যোগাযোগ করুন।"
+    },
+    "malayalam": {
+      "title": "അഡ്മിൻ",
+      "body": "നിങ്ങളുടെ അക്കൗണ്ട് അഡ്മിൻ തിരസ്കരിച്ചു. കൂടുതൽ വിശദീകരണത്തിന്, ദയവായി സപ്പോർട്ട് ടീമിനെ ബന്ധപ്പെടുക."
+    },
+    "gujarati": {
+      "title": "એડમિન",
+      "body": "તમારું એકાઉન્ટ એડમિન દ્વારા નકારી કાઢવામાં આવ્યું છે. વધુ સ્પષ્ટતા માટે, કૃપા કરીને સપોર્ટ ટીમનો સંપર્ક કરો."
+    },
+    "french": {
+      "title": "Administrateur",
+      "body": "Votre compte a été rejeté par l’administrateur. Pour plus de détails, veuillez contacter le support."
+    },
+    "spanish": {
+      "title": "Administrador",
+      "body": "Su cuenta ha sido rechazada por el administrador. Para más información, póngase en contacto con el soporte."
+    },
+    "variables": []
+  },
+  {
+    "key": "DRIVER_REQUEST_APPROVED",
+    "english": {
+      "title": "Request Approved",
+      "body": "Your request has been approved."
+    },
+    "hindi": {
+      "title": "अनुरोध स्वीकृत",
+      "body": "आपका अनुरोध स्वीकृत कर लिया गया है।"
+    },
+    "kannada": {
+      "title": "ವಿನಂತಿ ಅನುಮೋದಿತ",
+      "body": "ನಿಮ್ಮ ವಿನಂತಿಯನ್ನು ಅನುಮೋದಿಸಲಾಗಿದೆ."
+    },
+    "tamil": {
+      "title": "கோரிக்கை அங்கீகரிக்கப்பட்டது",
+      "body": "உங்கள் கோரிக்கை அங்கீகரிக்கப்பட்டது."
+    },
+    "telugu": {
+      "title": "అభ్యర్థన ఆమోదించబడింది",
+      "body": "మీ అభ్యర్థన ఆమోదించబడింది."
+    },
+    "marathi": {
+      "title": "विनंती मंजूर",
+      "body": "तुमची विनंती मंजूर झाली आहे."
+    },
+    "odia": {
+      "title": "ଅନୁରୋଧ ଗ୍ରହଣ କରାଯାଇଛି",
+      "body": "ଆପଣଙ୍କ ଅନୁରୋଧ ଗ୍ରହଣ କରାଯାଇଛି।"
+    },
+    "bengali": {
+      "title": "অনুরোধ অনুমোদিত",
+      "body": "আপনার অনুরোধ অনুমোদিত হয়েছে।"
+    },
+    "malayalam": {
+      "title": "അഭ്യർത്ഥന അംഗീകരിച്ചു",
+      "body": "നിങ്ങളുടെ അഭ്യർത്ഥന അംഗീകരിച്ചു."
+    },
+    "gujarati": {
+      "title": "વિનંતી સ્વીકારાઈ",
+      "body": "તમારી વિનંતી સ્વીકારાઈ છે."
+    },
+    "french": {
+      "title": "Demande approuvée",
+      "body": "Votre demande a été approuvée."
+    },
+    "spanish": {
+      "title": "Solicitud aprobada",
+      "body": "Su solicitud ha sido aprobada."
+    },
+    "variables": []
+  },
+  {
+    "key": "DRIVER_SOS_ALERT",
+    "english": {
+      "title": "Driver SOS Alerttttt!",
+      "body": "Driver {{driver_name}} has triggered a SOS alert. Please reach to the driver at {{driver_location}} as soon as possible."
+    },
+    "hindi": {
+      "title": "ड्राइवर SOS अलर्ट!",
+      "body": "ड्राइवर {{driver_name}} ने एक SOS अलर्ट ट्रिगर किया है। कृपया {{driver_location}} पर ड्राइवर तक जल्द से जल्द पहुँचें।"
+    },
+    "kannada": {
+      "title": "ಡ್ರೈವರ್ SOS ಅಲರ್ಟ್!",
+      "body": "ಡ್ರೈವರ್ {{driver_name}} ಅವರು SOS ಅಲರ್ಟ್ ಟ್ರಿಗರ್ ಮಾಡಿದ್ದಾರೆ. ದಯವಿಟ್ಟು {{driver_location}} ನಲ್ಲಿ ಡ್ರೈವರ್ ಬಳಿ ಶಕ್ಯವಾದಷ್ಟು ಬೇಗ ತಲುಪಿ."
+    },
+    "tamil": {
+      "title": "ஓட்டுநர் SOS எச்சரிக்கை!",
+      "body": "ஓட்டுநர் {{driver_name}} SOS எச்சரிக்கையை தூண்டியுள்ளார். தயவுசெய்து {{driver_location}} இல் ஓட்டுநரை விரைவில் அடையுங்கள்."
+    },
+    "telugu": {
+      "title": "డ్రైవర్ SOS అలర్ట్!",
+      "body": "డ్రైవర్ {{driver_name}} SOS అలర్ట్‌ను ట్రిగర్ చేశారు. దయచేసి {{driver_location}} వద్ద డ్రైవర్ వద్దకు వీలైనంత త్వరగా చేరుకోండి."
+    },
+    "marathi": {
+      "title": "ड्रायव्हर SOS अलर्ट!",
+      "body": "ड्रायव्हर {{driver_name}} ने SOS अलर्ट ट्रिगर केला आहे. कृपया {{driver_location}} येथे ड्रायव्हरपर्यंत शक्य तितक्या लवकर पोहोचू शका."
+    },
+    "odia": {
+      "title": "ଡ୍ରାଇଭର SOS ଆଲର୍ଟ!",
+      "body": "ଡ୍ରାଇଭର {{driver_name}} ଏକ SOS ଆଲର୍ଟ ଟ୍ରିଗର କରିଛନ୍ତି। ଦୟାକରି {{driver_location}} ଠାରେ ଡ୍ରାଇଭର ପାଖକୁ ଯଥାଶୀଘ୍ର ପହଞ୍ଚନ୍ତୁ।"
+    },
+    "bengali": {
+      "title": "ড্রাইভার SOS সতর্কতা!",
+      "body": "ড্রাইভার {{driver_name}} একটি SOS সতর্কতা চালু করেছেন। দয়া করে {{driver_location}} এ ড্রাইভারের কাছে যত দ্রুত সম্ভব পৌঁছান।"
+    },
+    "malayalam": {
+      "title": "ഡ്രൈവർ SOS അലേർട്ട്!",
+      "body": "ഡ്രൈവർ {{driver_name}} ഒരു SOS അലേർട്ട് ട്രിഗർ ചെയ്തു. ദയവായി {{driver_location}} ൽ ഡ്രൈവറുടെ അടുത്തേക്ക് എത്രയും വേഗം എത്തുക."
+    },
+    "gujarati": {
+      "title": "ડ્રાઇવર SOS એલર્ટ!",
+      "body": "ડ્રાઇવર {{driver_name}} એ SOS એલર્ટ ટ્રિગર કર્યું છે. કૃપા કરીને {{driver_location}} પર ડ્રાઇવર સુધી શક્ય તેટલી જલ્દી પહોંચો."
+    },
+    "french": {
+      "title": "Alerte SOS du conducteur !",
+      "body": "Le conducteur {{driver_name}} a déclenché une alerte SOS. Veuillez rejoindre le conducteur à {{driver_location}} dès que possible."
+    },
+    "spanish": {
+      "title": "¡Alerta SOS del conductor!",
+      "body": "El conductor {{driver_name}} ha activado una alerta SOS. Por favor, llegue al conductor en {{driver_location}} lo antes posible."
+    },
+    "variables": [
+      "driver_name",
+      "driver_location"
+    ]
+  },
+  {
+    "key": "DRIVER_ACCOUNT_INACTIVE_DUE_TO_DOCUMENT_EXPIRY",
+    "english": {
+      "title": "Account inactive Notice",
+      "body": "Your account has been inactive due to expired documents. Please update your documents to reactivate your account."
+    },
+    "hindi": {
+      "title": "खाता निष्क्रिय सूचना",
+      "body": "आपके दस्तावेज़ों की अवधि समाप्त होने के कारण आपका खाता निष्क्रिय कर दिया गया है। कृपया अपना खाता पुनः सक्रिय करने के लिए दस्तावेज़ अपडेट करें।"
+    },
+    "kannada": {
+      "title": "ಖಾತೆ ನಿಷ್ಕ್ರಿಯ ಸೂಚನೆ",
+      "body": "ದಾಖಲೆಗಳ ಅವಧಿ ಮುಗಿದಿರುವ ಕಾರಣದಿಂದ ನಿಮ್ಮ ಖಾತೆಯನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಲಾಗಿದೆ. ಖಾತೆಯನ್ನು ಮತ್ತೆ ಸಕ್ರಿಯಗೊಳಿಸಲು ದಯವಿಟ್ಟು ನಿಮ್ಮ ದಾಖಲೆಗಳನ್ನು ನವೀಕರಿಸಿ."
+    },
+    "tamil": {
+      "title": "கணக்கு செயலற்ற அறிவிப்பு",
+      "body": "உங்கள் ஆவணங்களின் காலாவதி காரணமாக உங்கள் கணக்கு செயலற்ற நிலையில் உள்ளது. கணக்கை மீண்டும் செயல்படுத்த, தயவுசெய்து உங்கள் ஆவணங்களைப் புதுப்பிக்கவும்."
+    },
+    "telugu": {
+      "title": "ఖాతా నిష్క్రియ నోటీసు",
+      "body": "మీ డాక్యుమెంట్ల గడువు ముగిసిన కారణంగా మీ ఖాతా నిష్క్రియం చేయబడింది. ఖాతాను మళ్లీ సక్రియం చేయడానికి దయచేసి మీ డాక్యుమెంట్లను అప్‌డేట్ చేయండి."
+    },
+    "marathi": {
+      "title": "खाते निष्क्रिय सूचना",
+      "body": "तुमच्या कागदपत्रांची मुदत संपल्यामुळे तुमचे खाते निष्क्रिय करण्यात आले आहे. खाते पुन्हा सक्रिय करण्यासाठी कृपया तुमची कागदपत्रे अपडेट करा."
+    },
+    "odia": {
+      "title": "ଆକାଉଣ୍ଟ ନିଷ୍କ୍ରିୟ ସୂଚନା",
+      "body": "ଆପଣଙ୍କ ଦସ୍ତାବିଜର ମେୟାଦ ସମାପ୍ତ ହେବା କାରଣରୁ ଆପଣଙ୍କ ଆକାଉଣ୍ଟ ନିଷ୍କ୍ରିୟ କରାଯାଇଛି। ଆକାଉଣ୍ଟକୁ ପୁନର୍ବାର ସକ୍ରିୟ କରିବା ପାଇଁ ଦୟାକରି ଆପଣଙ୍କ ଦସ୍ତାବିଜଗୁଡ଼ିକୁ ଅପଡେଟ୍ କରନ୍ତୁ।"
+    },
+    "bengali": {
+      "title": "অ্যাকাউন্ট নিষ্ক্রিয় বিজ্ঞপ্তি",
+      "body": "আপনার নথিপত্রের মেয়াদ শেষ হওয়ার কারণে আপনার অ্যাকাউন্ট নিষ্ক্রিয় করা হয়েছে। অ্যাকাউন্ট পুনরায় সক্রিয় করতে দয়া করে আপনার নথিপত্র আপডেট করুন।"
+    },
+    "malayalam": {
+      "title": "അക്കൗണ്ട് നിഷ്ക്രിയ നോട്ടീസ്",
+      "body": "നിങ്ങളുടെ രേഖകളുടെ കാലാവധി കഴിഞ്ഞതിനാൽ നിങ്ങളുടെ അക്കൗണ്ട് നിഷ്ക്രിയമാക്കിയിരിക്കുന്നു. അക്കൗണ്ട് വീണ്ടും സജീവമാക്കാൻ ദയവായി നിങ്ങളുടെ രേഖകൾ അപ്ഡേറ്റ് ചെയ്യുക."
+    },
+    "gujarati": {
+      "title": "એકાઉન્ટ નિષ્ક્રિય સૂચના",
+      "body": "તમારા દસ્તાવેજોની મુદત પૂરી થવાને કારણે તમારું એકાઉન્ટ નિષ્ક્રિય કરવામાં આવ્યું છે. એકાઉન્ટને ફરીથી સક્રિય કરવા માટે કૃપા કરીને તમારા દસ્તાવેજો અપડેટ કરો."
+    },
+    "french": {
+      "title": "Avis de compte inactif",
+      "body": "Votre compte a été désactivé en raison de l’expiration de vos documents. Veuillez mettre à jour vos documents pour réactiver votre compte."
+    },
+    "spanish": {
+      "title": "Aviso de cuenta inactiva",
+      "body": "Su cuenta ha estado inactiva debido a la caducidad de sus documentos. Actualice sus documentos para reactivarla."
+    },
+    "variables": []
+  },
+  {
+    "key": "HOURLY_TIME_LIMIT_EXCEEDED_CUSTOMER",
+    "english": {
+      "title": "Hourly limit exceeded for booking #{{booking_id}}!",
+      "body": "You exceeded the time limit by {{hours_exceeded}} hour{{hour_suffix}}. Extra {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/hour) has been added to your booking."
+    },
+    "hindi": {
+      "title": "बुकिंग #{{booking_id}} के लिए प्रति घंटे की सीमा पार हो गई!",
+      "body": "आपने समय सीमा {{hours_exceeded}} घंटे{{hour_suffix}} से अधिक पार कर ली है। आपकी बुकिंग में अतिरिक्त {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/घंटा) जोड़ दिया गया है।"
+    },
+    "kannada": {
+      "title": "ಬುಕಿಂಗ್ #{{booking_id}} ಗೆ ಗಂಟೆಯ ಮಿತಿ ಮೀರಿದೆ!",
+      "body": "ನೀವು ಸಮಯ ಮಿತಿಯನ್ನು {{hours_exceeded}} ಗಂಟೆ{{hour_suffix}} ಮೀರಿದ್ದೀರಿ. ನಿಮ್ಮ ಬುಕಿಂಗ್‌ಗೆ ಹೆಚ್ಚುವರಿ {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/ಗಂಟೆ) ಸೇರಿಸಲಾಗಿದೆ."
+    },
+    "tamil": {
+      "title": "புக்கிங் #{{booking_id}}க்கு மணிநேர வரம்பு மீறப்பட்டது!",
+      "body": "நீங்கள் நேர வரம்பை {{hours_exceeded}} மணி{{hour_suffix}} மீறிவிட்டீர்கள். உங்கள் புக்கிங்கில் கூடுதலாக {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/மணி) சேர்க்கப்பட்டுள்ளது."
+    },
+    "telugu": {
+      "title": "బుకింగ్ #{{booking_id}}కి గంట మితి మీరిపోయింది!",
+      "body": "మీరు సమయ పరిమితిని {{hours_exceeded}} గంట{{hour_suffix}} మించిపోయారు. మీ బుకింగ్‌లో అదనంగా {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/గంట) జోడించబడింది."
+    },
+    "marathi": {
+      "title": "बुकिंग #{{booking_id}} साठी तासाची मर्यादा ओलांडली!",
+      "body": "तुम्ही वेळेची मर्यादा {{hours_exceeded}} तास{{hour_suffix}} ने ओलांडली आहे. तुमच्या बुकिंगमध्ये अतिरिक्त {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/तास) जोडले गेले आहे."
+    },
+    "odia": {
+      "title": "ବୁକିଂ #{{booking_id}} ପାଇଁ ଘଣ୍ଟା ସୀମା ଅତିକ୍ରମ ହୋଇଛି!",
+      "body": "ଆପଣ ସମୟ ସୀମାକୁ {{hours_exceeded}} ଘଣ୍ଟା{{hour_suffix}} ଅଧିକ ଅତିକ୍ରମ କରିଛନ୍ତି। ଆପଣଙ୍କ ବୁକିଂରେ ଅତିରିକ୍ତ {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/ଘଣ୍ଟା) ଯୋଗ କରାଯାଇଛି।"
+    },
+    "bengali": {
+      "title": "বুকিং #{{booking_id}} এর জন্য ঘণ্টার সীমা অতিক্রম করা হয়েছে!",
+      "body": "আপনি সময়সীমা {{hours_exceeded}} ঘণ্টা{{hour_suffix}} অতিক্রম করেছেন। আপনার বুকিং-এ অতিরিক্ত {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/ঘণ্টা) যোগ করা হয়েছে।"
+    },
+    "malayalam": {
+      "title": "ബുക്കിംഗ് #{{booking_id}}ന് മണിക്കൂർ പരിധി കവിഞ്ഞു!",
+      "body": "നിങ്ങൾ സമയപരിധി {{hours_exceeded}} മണിക്കൂർ{{hour_suffix}} കവിഞ്ഞു. നിങ്ങളുടെ ബുക്കിംഗിൽ അധികം {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/മണിക്കൂർ) ചേർത്തിരിക്കുന്നു."
+    },
+    "gujarati": {
+      "title": "બુકિંગ #{{booking_id}} માટે કલાકની મર્યાદા ઓળંગાઈ!",
+      "body": "તમે સમય મર્યાદા {{hours_exceeded}} કલાક{{hour_suffix}} કરતાં વધુ ઓળંગી છે. તમારી બુકિંગમાં વધારાના {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/કલાક) ઉમેરાયા છે."
+    },
+    "french": {
+      "title": "Limite horaire dépassée pour la réservation n°{{booking_id}} !",
+      "body": "Vous avez dépassé la limite de temps de {{hours_exceeded}} heure{{hour_suffix}}. Un montant supplémentaire de {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/heure) a été ajouté à votre réservation."
+    },
+    "spanish": {
+      "title": "¡Límite horario superado para la reserva n.º {{booking_id}}!",
+      "body": "Ha superado el límite de tiempo por {{hours_exceeded}} hora{{hour_suffix}}. Se ha añadido un importe adicional de {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/hora) a su reserva."
+    },
+    "variables": [
+      "booking_id",
+      "hours_exceeded",
+      "hour_suffix",
+      "currency_symbol",
+      "extra_amount",
+      "hourly_rate"
+    ]
+  },
+  {
+    "key": "HOURLY_TIME_LIMIT_EXCEEDED_DRIVER",
+    "english": {
+      "title": "Hourly limit exceeded for booking #{{booking_id}}",
+      "body": "Customer exceeded the time limit by {{hours_exceeded}} hour{{hour_suffix}}. Extra {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/hour) has been added."
+    },
+    "hindi": {
+      "title": "बुकिंग #{{booking_id}} के लिए प्रति घंटे की सीमा पार हो गई",
+      "body": "ग्राहक ने समय सीमा {{hours_exceeded}} घंटे{{hour_suffix}} से अधिक पार कर ली है। अतिरिक्त {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/घंटा) जोड़ दिया गया है।"
+    },
+    "kannada": {
+      "title": "ಬುಕಿಂಗ್ #{{booking_id}} ಗೆ ಗಂಟೆಯ ಮಿತಿ ಮೀರಿದೆ",
+      "body": "ಗ್ರಾಹಕರು ಸಮಯ ಮಿತಿಯನ್ನು {{hours_exceeded}} ಗಂಟೆ{{hour_suffix}} ಮೀರಿದ್ದಾರೆ. ಹೆಚ್ಚುವರಿ {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/ಗಂಟೆ) ಸೇರಿಸಲಾಗಿದೆ."
+    },
+    "tamil": {
+      "title": "புக்கிங் #{{booking_id}}க்கு மணிநேர வரம்பு மீறப்பட்டது",
+      "body": "வாடிக்கையாளர் நேர வரம்பை {{hours_exceeded}} மணி{{hour_suffix}} மீறியுள்ளார். கூடுதலாக {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/மணி) சேர்க்கப்பட்டுள்ளது."
+    },
+    "telugu": {
+      "title": "బుకింగ్ #{{booking_id}}కి గంట మితి మీరిపోయింది",
+      "body": "కస్టమర్ సమయ పరిమితిని {{hours_exceeded}} గంట{{hour_suffix}} మించిపోయారు. అదనంగా {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/గంట) జోడించబడింది."
+    },
+    "marathi": {
+      "title": "बुकिंग #{{booking_id}} साठी तासाची मर्यादा ओलांडली",
+      "body": "ग्राहकाने वेळेची मर्यादा {{hours_exceeded}} तास{{hour_suffix}} ने ओलांडली आहे. अतिरिक्त {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/तास) जोडले गेले आहे."
+    },
+    "odia": {
+      "title": "ବୁକିଂ #{{booking_id}} ପାଇଁ ଘଣ୍ଟା ସୀମା ଅତିକ୍ରମ ହୋଇଛି",
+      "body": "ଗ୍ରାହକ {{hours_exceeded}} ଘଣ୍ଟା{{hour_suffix}} ଅଧିକ ସମୟ ସୀମା ଅତିକ୍ରମ କରିଛନ୍ତି। ଅତିରିକ୍ତ {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/ଘଣ୍ଟା) ଯୋଗ କରାଯାଇଛି।"
+    },
+    "bengali": {
+      "title": "বুকিং #{{booking_id}} এর জন্য ঘণ্টার সীমা অতিক্রম করা হয়েছে",
+      "body": "গ্রাহক সময়সীমা {{hours_exceeded}} ঘণ্টা{{hour_suffix}} অতিক্রম করেছেন। অতিরিক্ত {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/ঘণ্টা) যোগ করা হয়েছে।"
+    },
+    "malayalam": {
+      "title": "ബുക്കിംഗ് #{{booking_id}}ന് മണിക്കൂർ പരിധി കവിഞ്ഞു",
+      "body": "ഗ്രാഹകൻ സമയപരിധി {{hours_exceeded}} മണിക്കൂർ{{hour_suffix}} കവിഞ്ഞു. അധികം {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/മണിക്കൂർ) ചേർത്തിരിക്കുന്നു."
+    },
+    "gujarati": {
+      "title": "બુકિંગ #{{booking_id}} માટે કલાકની મર્યાદા ઓળંગાઈ",
+      "body": "ગ્રાહકે સમય મર્યાદા {{hours_exceeded}} કલાક{{hour_suffix}} કરતાં વધુ ઓળંગી છે. વધારાના {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/કલાક) ઉમેરાયા છે."
+    },
+    "french": {
+      "title": "Limite horaire dépassée pour la réservation n°{{booking_id}}",
+      "body": "Le client a dépassé la limite de temps de {{hours_exceeded}} heure{{hour_suffix}}. Un montant supplémentaire de {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/heure) a été ajouté."
+    },
+    "spanish": {
+      "title": "Límite horario superado para la reserva n.º {{booking_id}}",
+      "body": "El cliente superó el límite de tiempo por {{hours_exceeded}} hora{{hour_suffix}}. Se ha añadido un importe adicional de {{currency_symbol}}{{extra_amount}} ({{currency_symbol}}{{hourly_rate}}/hora)."
+    },
+    "variables": [
+      "booking_id",
+      "hours_exceeded",
+      "hour_suffix",
+      "currency_symbol",
+      "extra_amount",
+      "hourly_rate"
+    ]
+  },
+  {
+    "key": "PAYOUT_SUBSCRIPTION_EXPIRED",
+    "english": {
+      "title": "Payout Subscription Expired!",
+      "body": "Your payout subscription for {{vehicle_type}} has expired. Please purchase a new subscription to continue receiving payouts."
+    },
+    "hindi": {
+      "title": "पayout सब्सक्रिप्शन समाप्त हो गया!",
+      "body": "{{vehicle_type}} के लिए आपका payout सब्सक्रिप्शन समाप्त हो गया है। भुगतान प्राप्त करना जारी रखने के लिए कृपया नया सब्सक्रिप्शन खरीदें।"
+    },
+    "kannada": {
+      "title": "ಪೇಔಟ್ ಸಬ್‌ಸ್ಕ್ರಿಪ್ಷನ್ ಅವಧಿ ಮುಗಿದಿದೆ!",
+      "body": "{{vehicle_type}} ಗಾಗಿ ನಿಮ್ಮ ಪೇಔಟ್ ಸಬ್‌ಸ್ಕ್ರಿಪ್ಷನ್ ಅವಧಿ ಮುಗಿದಿದೆ. ಪಾವತಿಗಳನ್ನು ಮುಂದುವರಿಸಲು ದಯವಿಟ್ಟು ಹೊಸ ಸಬ್‌ಸ್ಕ್ರಿಪ್ಷನ್ ಖರೀದಿಸಿ."
+    },
+    "tamil": {
+      "title": "பேஅவுட் சந்தா காலாவதியானது!",
+      "body": "{{vehicle_type}}க்கான உங்கள் பேஅவுட் சந்தா காலாவதியாகிவிட்டது. பணம் பெறுவதைத் தொடர, தயவுசெய்து புதிய சந்தாவை வாங்கவும்."
+    },
+    "telugu": {
+      "title": "పేఅవుట్ సబ్‌స్క్రిప్షన్ గడువు ముగిసింది!",
+      "body": "{{vehicle_type}} కోసం మీ పేఅవుట్ సబ్‌స్క్రిప్షన్ గడువు ముగిసింది. చెల్లింపులు కొనసాగించడానికి దయచేసి కొత్త సబ్‌స్క్రిప్షన్ కొనుగోలు చేయండి."
+    },
+    "marathi": {
+      "title": "पेआउट सबस्क्रिप्शन संपले!",
+      "body": "{{vehicle_type}} साठी तुमचे पेआउट सबस्क्रिप्शन संपले आहे. पेआउट मिळवणे सुरू ठेवण्यासाठी कृपया नवीन सबस्क्रिप्शन खरेदी करा."
+    },
+    "odia": {
+      "title": "ପେଆଉଟ୍ ସବସ୍କ୍ରିପ୍ସନ୍ ମେୟାଦ ସମାପ୍ତ!",
+      "body": "{{vehicle_type}} ପାଇଁ ଆପଣଙ୍କ ପେଆଉଟ୍ ସବସ୍କ୍ରିପ୍ସନ୍ ମେୟାଦ ସମାପ୍ତ ହୋଇଛି। ପେଆଉଟ୍ ପ୍ରାପ୍ତ କରିବା ଜାରି ରଖିବା ପାଇଁ ଦୟାକରି ନୂଆ ସବସ୍କ୍ରିପ୍ସନ୍ କିଣନ୍ତୁ।"
+    },
+    "bengali": {
+      "title": "পেআউট সাবস্ক্রিপশন মেয়াদ শেষ!",
+      "body": "{{vehicle_type}} এর জন্য আপনার পেআউট সাবস্ক্রিপশনের মেয়াদ শেষ হয়েছে। পেমেন্ট পাওয়া চালিয়ে যেতে দয়া করে নতুন সাবস্ক্রিপশন কিনুন।"
+    },
+    "malayalam": {
+      "title": "പേയ്ഔട്ട് സബ്സ്ക്രിപ്ഷൻ കാലാവധി കഴിഞ്ഞു!",
+      "body": "{{vehicle_type}}നുള്ള നിങ്ങളുടെ പേയ്ഔട്ട് സബ്സ്ക്രിപ്ഷന്റെ കാലാവധി കഴിഞ്ഞു. പേയ്മെന്റുകൾ തുടരാൻ ദയവായി പുതിയ സബ്സ്ക്രിപ്ഷൻ വാങ്ങുക."
+    },
+    "gujarati": {
+      "title": "પેઆઉટ સબ્સ્ક્રિપ્શન સમાપ્ત થયું!",
+      "body": "{{vehicle_type}} માટે તમારું પેઆઉટ સબ્સ્ક્રિપ્શન સમાપ્ત થઈ ગયું છે. પેઆઉટ મેળવવાનું ચાલુ રાખવા માટે કૃપા કરીને નવું સબ્સ્ક્રિપ્શન ખરીદો."
+    },
+    "french": {
+      "title": "Abonnement de paiement expiré !",
+      "body": "Votre abonnement de paiement pour {{vehicle_type}} a expiré. Veuillez acheter un nouvel abonnement pour continuer à recevoir des paiements."
+    },
+    "spanish": {
+      "title": "¡Suscripción de pagos caducada!",
+      "body": "Su suscripción de pagos para {{vehicle_type}} ha caducado. Por favor, compre una nueva suscripción para seguir recibiendo pagos."
+    },
+    "variables": [
+      "vehicle_type"
+    ]
+  },
+  {
+    "key": "DRIVER_RIDE_COMPLETED_NEXT_SCHEDULED",
+    "english": {
+      "title": "Ride completed. Your next scheduled ride will start shortly",
+      "body": "The payment for your completed ride has been processed successfully. Your next scheduled ride will begin shortly."
+    },
+    "hindi": {
+      "title": "यात्रा पूरी हुई। आपकी अगली निर्धारित यात्रा जल्द शुरू होगी",
+      "body": "आपकी पूरी हुई यात्रा का भुगतान सफलतापूर्वक प्रोसेस कर दिया गया है। आपकी अगली निर्धारित यात्रा जल्द ही शुरू होगी।"
+    },
+    "kannada": {
+      "title": "ಪ್ರಯಾಣ ಪೂರ್ಣಗೊಂಡಿದೆ. ನಿಮ್ಮ ಮುಂದಿನ ನಿಗದಿತ ಪ್ರಯಾಣ ಶೀಘ್ರದಲ್ಲೇ ಆರಂಭವಾಗುತ್ತದೆ",
+      "body": "ನಿಮ್ಮ ಪೂರ್ಣಗೊಂಡ ಪ್ರಯಾಣದ ಪಾವತಿ ಯಶಸ್ವಿಯಾಗಿ ಪ್ರಕ್ರಿಯೆಗೊಳಿಸಲಾಗಿದೆ. ನಿಮ್ಮ ಮುಂದಿನ ನಿಗದಿತ ಪ್ರಯಾಣ ಶೀಘ್ರದಲ್ಲೇ ಆರಂಭವಾಗುತ್ತದೆ."
+    },
+    "tamil": {
+      "title": "பயணம் முடிந்தது. உங்கள் அடுத்த திட்டமிடப்பட்ட பயணம் விரைவில் தொடங்கும்",
+      "body": "முடிந்த உங்கள் பயணத்திற்கான கட்டணம் வெற்றிகரமாக செயலாக்கப்பட்டது. உங்கள் அடுத்த திட்டமிடப்பட்ட பயணம் விரைவில் தொடங்கும்."
+    },
+    "telugu": {
+      "title": "ప్రయాణం పూర్తయింది. మీ తదుపరి షెడ్యూల్డ్ రైడ్ త్వరలో ప్రారంభమవుతుంది",
+      "body": "మీ పూర్తయిన రైడ్ కోసం చెల్లింపు విజయవంతంగా ప్రాసెస్ చేయబడింది. మీ తదుపరి షెడ్యూల్డ్ రైడ్ త్వరలో ప్రారంభమవుతుంది."
+    },
+    "marathi": {
+      "title": "प्रवास पूर्ण झाला. तुमची पुढील शेड्यूल्ड राइड लवकरच सुरू होईल",
+      "body": "तुमच्या पूर्ण झालेल्या राइडचे पेमेंट यशस्वीपणे प्रक्रिया केले गेले आहे. तुमची पुढील शेड्यूल्ड राइड लवकरच सुरू होईल."
+    },
+    "odia": {
+      "title": "ଯାତ୍ରା ସମ୍ପୂର୍ଣ୍ଣ ହୋଇଛି। ଆପଣଙ୍କ ପରବର୍ତ୍ତୀ ନିର୍ଦ୍ଧାରିତ ଯାତ୍ରା ଶୀଘ୍ର ଆରମ୍ଭ ହେବ",
+      "body": "ଆପଣଙ୍କ ସମ୍ପୂର୍ଣ୍ଣ ଯାତ୍ରାର ଚୁକ୍ତି ସଫଳତାର ସହିତ ପ୍ରକ୍ରିୟାକରଣ ହୋଇଛି। ଆପଣଙ୍କ ପରବର୍ତ୍ତୀ ନିର୍ଦ୍ଧାରିତ ଯାତ୍ରା ଶୀଘ୍ର ଆରମ୍ଭ ହେବ।"
+    },
+    "bengali": {
+      "title": "যাত্রা সম্পূর্ণ হয়েছে। আপনার পরবর্তী নির্ধারিত যাত্রা শীঘ্রই শুরু হবে",
+      "body": "আপনার সম্পূর্ণ হওয়া যাত্রার পেমেন্ট সফলভাবে প্রক্রিয়াকরণ করা হয়েছে। আপনার পরবর্তী নির্ধারিত যাত্রা শীঘ্রই শুরু হবে।"
+    },
+    "malayalam": {
+      "title": "യാത്ര പൂർത്തിയായി. നിങ്ങളുടെ അടുത്ത ഷെഡ്യൂൾഡ് റൈഡ് ഉടൻ ആരംഭിക്കും",
+      "body": "നിങ്ങളുടെ പൂർത്തിയായ റൈഡിന്റെ പേയ്മെന്റ് വിജയകരമായി പ്രോസസ്സ് ചെയ്തു. നിങ്ങളുടെ അടുത്ത ഷെഡ്യൂൾഡ് റൈഡ് ഉടൻ ആരംഭിക്കും."
+    },
+    "gujarati": {
+      "title": "રાઈડ પૂર્ણ થઈ. તમારી આગામી શેડ્યુલ્ડ રાઈડ ટૂંક સમયમાં શરૂ થશે",
+      "body": "તમારી પૂર્ણ થયેલ રાઈડની ચુકવણી સફળતાપૂર્વક પ્રક્રિયા કરવામાં આવી છે. તમારી આગામી શેડ્યુલ્ડ રાઈડ ટૂંક સમયમાં શરૂ થશે."
+    },
+    "french": {
+      "title": "Course terminée. Votre prochaine course programmée commencera bientôt",
+      "body": "Le paiement de votre course terminée a été traité avec succès. Votre prochaine course programmée commencera bientôt."
+    },
+    "spanish": {
+      "title": "Viaje completado. Su próximo viaje programado comenzará pronto",
+      "body": "El pago de su viaje completado se ha procesado correctamente. Su próximo viaje programado comenzará en breve."
+    },
+    "variables": []
+  },
+  {
+    "key": "CUSTOMER_NEXT_SCHEDULED_RIDE_REMINDER",
+    "english": {
+      "title": "Get ready! Your next scheduled ride is starting soon",
+      "body": "Your next scheduled ride is just around the corner. Please be prepared for pickup shortly. We look forward to serving you again!"
+    },
+    "hindi": {
+      "title": "तैयार हो जाइए! आपकी अगली निर्धारित यात्रा जल्द शुरू होने वाली है",
+      "body": "आपकी अगली निर्धारित यात्रा बस शुरू होने वाली है। कृपया पिकअप के लिए तैयार रहें। हम फिर से आपकी सेवा करने के लिए उत्सुक हैं!"
+    },
+    "kannada": {
+      "title": "ಸಿದ್ಧರಾಗಿ! ನಿಮ್ಮ ಮುಂದಿನ ನಿಗದಿತ ಪ್ರಯಾಣ ಶೀಘ್ರದಲ್ಲೇ ಆರಂಭವಾಗಲಿದೆ",
+      "body": "ನಿಮ್ಮ ಮುಂದಿನ ನಿಗದಿತ ಪ್ರಯಾಣ ಇದೀಗ ಆರಂಭವಾಗಲಿದೆ. ಪಿಕಪ್‌ಗಾಗಿ ದಯವಿಟ್ಟು ತಯಾರಾಗಿರಿ. ನಿಮಗೆ ಮತ್ತೊಮ್ಮೆ ಸೇವೆ ಸಲ್ಲಿಸಲು ನಾವು ಕಾಯುತ್ತಿದ್ದೇವೆ!"
+    },
+    "tamil": {
+      "title": "தயாராகுங்கள்! உங்கள் அடுத்த திட்டமிடப்பட்ட பயணம் விரைவில் தொடங்கவுள்ளது",
+      "body": "உங்கள் அடுத்த திட்டமிடப்பட்ட பயணம் தொடங்கவுள்ளது. பிக்அப்பிற்கு தயாராக இருக்கவும். உங்களுக்கு மீண்டும் சேவை செய்ய நாங்கள் எதிர்பார்த்துக் காத்திருக்கிறோம்!"
+    },
+    "telugu": {
+      "title": "సిద్ధంగా ఉండండి! మీ తదుపరి షెడ్యూల్డ్ రైడ్ త్వరలో ప్రారంభమవుతుంది",
+      "body": "మీ తదుపరి షెడ్యూల్డ్ రైడ్ త్వరలో ప్రారంభమవుతుంది. పికప్ కోసం దయచేసి సిద్ధంగా ఉండండి. మీకు మళ్లీ సేవ చేయడానికి మేము ఎదురుచూస్తున్నాము!"
+    },
+    "marathi": {
+      "title": "तयार व्हा! तुमची पुढील शेड्यूल्ड राइड लवकरच सुरू होणार आहे",
+      "body": "तुमची पुढील शेड्यूल्ड राइड लगेच सुरू होणार आहे. पिकअपसाठी कृपया तयार राहा. तुम्हाला पुन्हा सेवा देण्यासाठी आम्ही उत्सुक आहोत!"
+    },
+    "odia": {
+      "title": "ପ୍ରସ୍ତୁତ ହୁଅନ୍ତୁ! ଆପଣଙ୍କ ପରବର୍ତ୍ତୀ ନିର୍ଦ୍ଧାରିତ ଯାତ୍ରା ଶୀଘ୍ର ଆରମ୍ଭ ହେବ",
+      "body": "ଆପଣଙ୍କ ପରବର୍ତ୍ତୀ ନିର୍ଦ୍ଧାରିତ ଯାତ୍ରା ଶୀଘ୍ର ଆରମ୍ଭ ହେବ। ପିକଅପ୍ ପାଇଁ ଦୟାକରି ପ୍ରସ୍ତୁତ ରୁହନ୍ତୁ। ଆପଣଙ୍କୁ ପୁନର୍ବାର ସେବା ଦେବାକୁ ଆମେ ଉତ୍ସୁକ ଅଛୁ!"
+    },
+    "bengali": {
+      "title": "তৈরি হোন! আপনার পরবর্তী নির্ধারিত যাত্রা শীঘ্রই শুরু হতে চলেছে",
+      "body": "আপনার পরবর্তী নির্ধারিত যাত্রা শীঘ্রই শুরু হতে চলেছে। পিকআপের জন্য দয়া করে প্রস্তুত থাকুন। আপনাকে আবার সেবা দিতে আমরা উন্মুখ!"
+    },
+    "malayalam": {
+      "title": "തയ്യാറാകൂ! നിങ്ങളുടെ അടുത്ത ഷെഡ്യൂൾഡ് റൈഡ് ഉടൻ ആരംഭിക്കും",
+      "body": "നിങ്ങളുടെ അടുത്ത ഷെഡ്യൂൾഡ് റൈഡ് ഉടൻ ആരംഭിക്കും. പിക്കപ്പിനായി ദയവായി തയ്യാറാകൂ. നിങ്ങളെ വീണ്ടും സേവിക്കാൻ ഞങ്ങൾ കാത്തിരിക്കുന്നു!"
+    },
+    "gujarati": {
+      "title": "તૈયાર થાઓ! તમારી આગામી શેડ્યુલ્ડ રાઈડ ટૂંક સમયમાં શરૂ થશે",
+      "body": "તમારી આગામી શેડ્યુલ્ડ રાઈડ ટૂંક સમયમાં શરૂ થશે. પિકઅપ માટે કૃપા કરીને તૈયાર રહો. તમને ફરીથી સેવા આપવા માટે અમે ઉત્સુક છીએ!"
+    },
+    "french": {
+      "title": "Préparez-vous ! Votre prochaine course programmée commence bientôt",
+      "body": "Votre prochaine course programmée approche à grands pas. Veuillez vous préparer pour le ramassage. Nous avons hâte de vous servir à nouveau !"
+    },
+    "spanish": {
+      "title": "¡Prepárate! Tu próximo viaje programado comenzará pronto",
+      "body": "Tu próximo viaje programado está a la vuelta de la esquina. Por favor, prepárate para la recogida. ¡Esperamos poder servirte de nuevo!"
+    },
+    "variables": []
+  },
+  {
+    "key": "PAYMENT_DONE",
+    "english": {
+      "title": "Yeah! Your ride is completed!",
+      "body": "Tap to check the amount earned."
+    },
+    "hindi": {
+      "title": "याय! आपकी सवारी पूरी हो गई है!",
+      "body": "कमाई की गई राशि की जांच करने के लिए टैप करें।"
+    },
+    "kannada": {
+      "title": "ಯಾಯ್! ನಿಮ್ಮ ಪ್ರಯಾಣ ಪೂರ್ಣಗೊಂಡಿದೆ!",
+      "body": "ಗಳಿಸಿದ ಮೊತ್ತವನ್ನು ಪರಿಶೀಲಿಸಲು ಟ್ಯಾಪ್ ಮಾಡಿ."
+    },
+    "tamil": {
+      "title": "யே! உங்கள் பயணம் முடிந்தது!",
+      "body": "சம்பாதித்த தொகையை சரிபார்க்க டேப் செய்யவும்."
+    },
+    "telugu": {
+      "title": "యే! మీ రైడ్ పూర్తయింది!",
+      "body": "సంపాదించిన మొత్తాన్ని తనిఖీ చేయడానికి ట్యాప్ చేయండి."
+    },
+    "marathi": {
+      "title": "येय! तुमची राइड पूर्ण झाली!",
+      "body": "कमावलेली रक्कम तपासण्यासाठी टॅप करा."
+    },
+    "odia": {
+      "title": "ୟେ! ଆପଣଙ୍କ ଯାତ୍ରା ସମ୍ପୂର୍ଣ୍ଣ ହୋଇଛି!",
+      "body": "କମାଇଥିବା ରାଶି ଯାଞ୍ଚ କରିବା ପାଇଁ ଟ୍ୟାପ୍ କରନ୍ତୁ।"
+    },
+    "bengali": {
+      "title": "ইয়ে! আপনার যাত্রা সম্পূর্ণ হয়েছে!",
+      "body": "আয়ের পরিমাণ চেক করতে ট্যাপ করুন।"
+    },
+    "malayalam": {
+      "title": "യേ! നിങ്ങളുടെ റൈഡ് പൂർത്തിയായി!",
+      "body": "നേടിയ തുക പരിശോധിക്കാൻ ടാപ്പ് ചെയ്യുക."
+    },
+    "gujarati": {
+      "title": "યે! તમારી રાઈડ પૂર્ણ થઈ!",
+      "body": "કમાયેલી રકમ તપાસવા માટે ટેપ કરો."
+    },
+    "french": {
+      "title": "Yay! Votre trajet est terminé!",
+      "body": "Appuyez pour vérifier le montant gagné."
+    },
+    "spanish": {
+      "title": "¡Yay! ¡Tu viaje ha terminado!",
+      "body": "Toca para verificar la cantidad ganada."
+    },
+    "variables": []
+  },
+  {
+    "key": "PAYOUT_PASS_EXPIRED_MAX_RIDES",
+    "english": {
+      "title": "Payout Pass Expired!",
+      "body": "Your payout pass for {{vehicle_type}} has expired because the maximum number of rides has been completed."
+    },
+    "hindi": {
+      "title": "पेआउट पास समाप्त हो गया!",
+      "body": "{{vehicle_type}} के लिए आपका पेआउट पास अधिकतम राइड्स पूरी होने के कारण समाप्त हो गया है।"
+    },
+    "kannada": {
+      "title": "ಪೇಔಟ್ ಪಾಸ್ ಅವಧಿ ಮುಗಿದಿದೆ!",
+      "body": "ಗರಿಷ್ಠ ಸಂಖ್ಯೆಯ ರೈಡ್‌ಗಳು ಪೂರ್ಣಗೊಂಡಿರುವ ಕಾರಣ {{vehicle_type}} ಗಾಗಿ ನಿಮ್ಮ ಪೇಔಟ್ ಪಾಸ್ ಅವಧಿ ಮುಗಿದಿದೆ."
+    },
+    "tamil": {
+      "title": "பேஅவுட் பாஸ் காலாவதியானது!",
+      "body": "அதிகபட்ச பயணங்கள் முடிந்ததால் {{vehicle_type}}க்கான உங்கள் பேஅவுட் பாஸ் காலாவதியாகிவிட்டது."
+    },
+    "telugu": {
+      "title": "పేఅవుట్ పాస్ గడువు ముగిసింది!",
+      "body": "గరిష్ట సంఖ్యలో రైడ్‌లు పూర్తయిన కారణంగా {{vehicle_type}} కోసం మీ పేఅవుట్ పాస్ గడువు ముగిసింది."
+    },
+    "marathi": {
+      "title": "पेआउट पास संपला!",
+      "body": "कमाल राइड्स पूर्ण झाल्यामुळे {{vehicle_type}} साठी तुमचा पेआउट पास संपला आहे."
+    },
+    "odia": {
+      "title": "ପେଆଉଟ୍ ପାସ୍ ମେୟାଦ ସମାପ୍ତ!",
+      "body": "ଅଧିକତମ ସଂଖ୍ୟକ ରାଇଡ୍ ସମ୍ପୂର୍ଣ୍ଣ ହେବା କାରଣରୁ {{vehicle_type}} ପାଇଁ ଆପଣଙ୍କ ପେଆଉଟ୍ ପାସ୍ ମେୟାଦ ସମାପ୍ତ ହୋଇଛି।"
+    },
+    "bengali": {
+      "title": "পেআউট পাস মেয়াদ শেষ!",
+      "body": "সর্বোচ্চ সংখ্যক রাইড সম্পূর্ণ হওয়ার কারণে {{vehicle_type}} এর জন্য আপনার পেআউট পাস মেয়াদ শেষ হয়েছে।"
+    },
+    "malayalam": {
+      "title": "പേയ്ഔട്ട് പാസ് കാലാവധി കഴിഞ്ഞു!",
+      "body": "പരമാവധി റൈഡുകൾ പൂർത്തിയായതിനാൽ {{vehicle_type}}നുള്ള നിങ്ങളുടെ പേയ്ഔട്ട് പാസിന്റെ കാലാവധി കഴിഞ്ഞു."
+    },
+    "gujarati": {
+      "title": "પેઆઉટ પાસ સમાપ્ત થયું!",
+      "body": "મહત્તમ રાઈડ્સ પૂર્ણ થવાને કારણે {{vehicle_type}} માટે તમારું પેઆઉટ પાસ સમાપ્ત થઈ ગયું છે."
+    },
+    "french": {
+      "title": "Pass de paiement expiré !",
+      "body": "Votre pass de paiement pour {{vehicle_type}} a expiré car le nombre maximum de courses a été atteint."
+    },
+    "spanish": {
+      "title": "¡Pase de pagos caducado!",
+      "body": "Su pase de pagos para {{vehicle_type}} ha caducado porque se alcanzó el número máximo de viajes."
+    },
+    "variables": [
+      "vehicle_type"
+    ]
+  },
+  {
+    "key": "PASS_EXPIRED",
+    "english": {
+      "title": "Ride Pass Expired!",
+      "body": "Your {{pass_category}} pass for {{vehicle_type}} has expired. Please purchase a new pass to continue using our pass services."
+    },
+    "hindi": {
+      "title": "राइड पास समाप्त हो गया!",
+      "body": "{{vehicle_type}} के लिए आपका {{pass_category}} पास समाप्त हो गया है। पास सेवाओं का उपयोग जारी रखने के लिए कृपया नया पास खरीदें।"
+    },
+    "kannada": {
+      "title": "ರೈಡ್ ಪಾಸ್ ಅವಧಿ ಮುಗಿದಿದೆ!",
+      "body": "{{vehicle_type}} ಗಾಗಿ ನಿಮ್ಮ {{pass_category}} ಪಾಸ್ ಅವಧಿ ಮುಗಿದಿದೆ. ನಮ್ಮ ಪಾಸ್ ಸೇವೆಗಳನ್ನು ಮುಂದುವರಿಸಲು ದಯವಿಟ್ಟು ಹೊಸ ಪಾಸ್ ಖರೀದಿಸಿ."
+    },
+    "tamil": {
+      "title": "ரைடு பாஸ் காலாவதியானது!",
+      "body": "{{vehicle_type}}க்கான உங்கள் {{pass_category}} பாஸ் காலாவதியாகிவிட்டது. பாஸ் சேவைகளைத் தொடர புதிய பாஸை வாங்கவும்."
+    },
+    "telugu": {
+      "title": "రైడ్ పాస్ గడువు ముగిసింది!",
+      "body": "{{vehicle_type}} కోసం మీ {{pass_category}} పాస్ గడువు ముగిసింది. పాస్ సేవలను కొనసాగించడానికి దయచేసి కొత్త పాస్ కొనుగోలు చేయండి."
+    },
+    "marathi": {
+      "title": "राइड पास संपला!",
+      "body": "{{vehicle_type}} साठी तुमचा {{pass_category}} पास संपला आहे. पास सेवा सुरू ठेवण्यासाठी कृपया नवीन पास खरेदी करा."
+    },
+    "odia": {
+      "title": "ରାଇଡ୍ ପାସ୍ ମେୟାଦ ସମାପ୍ତ!",
+      "body": "{{vehicle_type}} ପାଇଁ ଆପଣଙ୍କ {{pass_category}} ପାସ୍ ମେୟାଦ ସମାପ୍ତ ହୋଇଛି। ପାସ୍ ସେବାଗୁଡ଼ିକୁ ଜାରି ରଖିବା ପାଇଁ ଦୟାକରି ନୂଆ ପାସ୍ କିଣନ୍ତୁ।"
+    },
+    "bengali": {
+      "title": "রাইড পাস মেয়াদ শেষ!",
+      "body": "{{vehicle_type}} এর জন্য আপনার {{pass_category}} পাস মেয়াদ শেষ হয়েছে। পাস সার্ভিস চালিয়ে যেতে নতুন পাস কিনুন।"
+    },
+    "malayalam": {
+      "title": "റൈഡ് പാസ് കാലാവധി കഴിഞ്ഞു!",
+      "body": "{{vehicle_type}}നുള്ള നിങ്ങളുടെ {{pass_category}} പാസിന്റെ കാലാവധി കഴിഞ്ഞു. പാസ് സേവനങ്ങൾ തുടരാൻ പുതിയ പാസ് വാങ്ങുക."
+    },
+    "gujarati": {
+      "title": "રાઈડ પાસ સમાપ્ત થયું!",
+      "body": "{{vehicle_type}} માટે તમારું {{pass_category}} પાસ સમાપ્ત થઈ ગયું છે. પાસ સેવાઓ ચાલુ રાખવા માટે કૃપા કરીને નવું પાસ ખરીદો."
+    },
+    "french": {
+      "title": "Pass de trajet expiré !",
+      "body": "Votre pass {{pass_category}} pour {{vehicle_type}} a expiré. Veuillez acheter un nouveau pass pour continuer à utiliser nos services."
+    },
+    "spanish": {
+      "title": "¡Pase de viaje caducado!",
+      "body": "Tu pase {{pass_category}} para {{vehicle_type}} ha caducado. Por favor, compra un nuevo pase para seguir utilizando nuestros servicios."
+    },
+    "variables": [
+      "pass_category",
+      "vehicle_type"
+    ]
+  },
+  {
+    "key": "MESSAGE_DRIVER",
+    "english": {
+      "title": "New message received from driver",
+      "body": "{{message}}"
+    },
+    "hindi": {
+      "title": "चालक से नया संदेश प्राप्त हुआ",
+      "body": "{{message}}"
+    },
+    "kannada": {
+      "title": "ಡ್ರೈವರ್‌ನಿಂದ ಹೊಸ ಸಂದೇಶ ಬಂದಿದೆ",
+      "body": "{{message}}"
+    },
+    "tamil": {
+      "title": "ஓட்டுநரிடமிருந்து புதிய செய்தி வந்துள்ளது",
+      "body": "{{message}}"
+    },
+    "telugu": {
+      "title": "డ్రైవర్ నుండి కొత్త సందేశం వచ్చింది",
+      "body": "{{message}}"
+    },
+    "marathi": {
+      "title": "ड्रायव्हरकडून नवीन संदेश प्राप्त झाला",
+      "body": "{{message}}"
+    },
+    "odia": {
+      "title": "ଡ୍ରାଇଭରଙ୍କଠାରୁ ନୂଆ ସନ୍ଦେଶ ପ୍ରାପ୍ତ ହୋଇଛି",
+      "body": "{{message}}"
+    },
+    "bengali": {
+      "title": "ড্রাইভারের কাছ থেকে নতুন বার্তা এসেছে",
+      "body": "{{message}}"
+    },
+    "malayalam": {
+      "title": "ഡ്രൈവറിൽ നിന്ന് പുതിയ സന്ദേശം ലഭിച്ചു",
+      "body": "{{message}}"
+    },
+    "gujarati": {
+      "title": "ડ્રાઇવર તરફથી નવો સંદેશ મળ્યો",
+      "body": "{{message}}"
+    },
+    "french": {
+      "title": "Nouveau message reçu du conducteur",
+      "body": "{{message}}"
+    },
+    "spanish": {
+      "title": "Nuevo mensaje recibido del conductor",
+      "body": "{{message}}"
+    },
+    "variables": [
+      "message"
+    ]
+  },
+  {
+    "key": "MESSAGE_CUSTOMER",
+    "english": {
+      "title": "New message received from customer",
+      "body": "{{message}}"
+    },
+    "hindi": {
+      "title": "ग्राहक से नया संदेश प्राप्त हुआ",
+      "body": "{{message}}"
+    },
+    "kannada": {
+      "title": "ಗ್ರಾಹಕರಿಂದ ಹೊಸ ಸಂದೇಶ ಬಂದಿದೆ",
+      "body": "{{message}}"
+    },
+    "tamil": {
+      "title": "வாடிக்கையாளரிடமிருந்து புதிய செய்தி வந்துள்ளது",
+      "body": "{{message}}"
+    },
+    "telugu": {
+      "title": "కస్టమర్ నుండి కొత్త సందేశం వచ్చింది",
+      "body": "{{message}}"
+    },
+    "marathi": {
+      "title": "ग्राहकाकडून नवीन संदेश प्राप्त झाला",
+      "body": "{{message}}"
+    },
+    "odia": {
+      "title": "ଗ୍ରାହକଙ୍କଠାରୁ ନୂଆ ସନ୍ଦେଶ ପ୍ରାପ୍ତ ହୋଇଛି",
+      "body": "{{message}}"
+    },
+    "bengali": {
+      "title": "গ্রাহকের কাছ থেকে নতুন বার্তা এসেছে",
+      "body": "{{message}}"
+    },
+    "malayalam": {
+      "title": "ഗ്രാഹകനിൽ നിന്ന് പുതിയ സന്ദേശം ലഭിച്ചു",
+      "body": "{{message}}"
+    },
+    "gujarati": {
+      "title": "ગ્રાહક તરફથી નવો સંદેશ મળ્યો",
+      "body": "{{message}}"
+    },
+    "french": {
+      "title": "Nouveau message reçu du client",
+      "body": "{{message}}"
+    },
+    "spanish": {
+      "title": "Nuevo mensaje recibido del cliente",
+      "body": "{{message}}"
+    },
+    "variables": [
+      "message"
+    ]
+  },
+  {
+    "key": "INSUFFICIENT_WALLET_FUNDS",
+    "english": {
+      "title": "Insufficient funds",
+      "body": "You do not have sufficient funds in your wallet to complete this booking."
+    },
+    "hindi": {
+      "title": "अपर्याप्त धन",
+      "body": "इस बुकिंग को पूरा करने के लिए आपके वॉलेट में पर्याप्त धन नहीं है।"
+    },
+    "kannada": {
+      "title": "ಸಾಕಷ್ಟು ಹಣ ಇಲ್ಲ",
+      "body": "ಈ ಬುಕಿಂಗ್ ಪೂರ್ಣಗೊಳಿಸಲು ನಿಮ್ಮ ವಾಲೆಟ್‌ನಲ್ಲಿ ಸಾಕಷ್ಟು ಹಣ ಇಲ್ಲ."
+    },
+    "tamil": {
+      "title": "போதுமான நிதி இல்லை",
+      "body": "இந்த புக்கிங்கை முடிக்க உங்கள் வாலெட்டில் போதுமான நிதி இல்லை."
+    },
+    "telugu": {
+      "title": "సరిపడా నిధులు లేవు",
+      "body": "ఈ బుకింగ్ పూర్తి చేయడానికి మీ వాలెట్‌లో సరిపడా నిధులు లేవు."
+    },
+    "marathi": {
+      "title": "अपुरे पैसे",
+      "body": "ही बुकिंग पूर्ण करण्यासाठी तुमच्या वॉलेटमध्ये पुरेसे पैसे नाहीत."
+    },
+    "odia": {
+      "title": "ପର୍ଯ୍ୟାପ୍ତ ଅର୍ଥ ନାହିଁ",
+      "body": "ଏହି ବୁକିଂ ସମ୍ପୂର୍ଣ୍ଣ କରିବା ପାଇଁ ଆପଣଙ୍କ ଓ୍ବାଲେଟ୍‌ରେ ପର୍ଯ୍ୟାପ୍ତ ଅର୍ଥ ନାହିଁ।"
+    },
+    "bengali": {
+      "title": "অপর্যাপ্ত তহবিল",
+      "body": "এই বুকিং সম্পূর্ণ করার জন্য আপনার ওয়ালেটে পর্যাপ্ত তহবিল নেই।"
+    },
+    "malayalam": {
+      "title": "പോരാത്ത തുക",
+      "body": "ഈ ബുക്കിംഗ് പൂർത്തിയാക്കാൻ നിങ്ങളുടെ വാലറ്റിൽ പോരാത്ത തുകയാണ്."
+    },
+    "gujarati": {
+      "title": "અપૂરતા નાણાં",
+      "body": "આ બુકિંગ પૂર્ણ કરવા માટે તમારા વૉલેટમાં પૂરતા નાણાં નથી."
+    },
+    "french": {
+      "title": "Fonds insuffisants!",
+      "body": "Vous n'avez pas suffisamment de fonds dans votre portefeuille pour terminer cette réservation."
+    },
+    "spanish": {
+      "title": "Fondos insuficientes",
+      "body": "No tienes suficientes fondos en la billetera para completar esta reserva ."
+    },
+    "variables": []
+  },
+  {
+    "key": "PAYMENT_COMPLETED",
+    "english": {
+      "title": "Payment completed",
+      "body": "Your payment has been completed successfully."
+    },
+    "hindi": {
+      "title": "भुगतान पूरा हुआ",
+      "body": "आपका भुगतान सफलतापूर्वक पूरा हो गया है।"
+    },
+    "kannada": {
+      "title": "ಪಾವತಿ ಪೂರ್ಣಗೊಂಡಿದೆ",
+      "body": "ನಿಮ್ಮ ಪಾವತಿ ಯಶಸ್ವಿಯಾಗಿ ಪೂರ್ಣಗೊಂಡಿದೆ."
+    },
+    "tamil": {
+      "title": "கட்டணம் முடிந்தது",
+      "body": "உங்கள் கட்டணம் வெற்றிகரமாக முடிந்தது."
+    },
+    "telugu": {
+      "title": "చెల్లింపు పూర్తయింది",
+      "body": "మీ చెల్లింపు విజయవంతంగా పూర్తయింది."
+    },
+    "marathi": {
+      "title": "पेमेंट पूर्ण झाले",
+      "body": "तुमचे पेमेंट यशस्वीपणे पूर्ण झाले आहे."
+    },
+    "odia": {
+      "title": "ଚୁକ୍ତି ସମ୍ପୂର୍ଣ୍ଣ ହୋଇଛି",
+      "body": "ଆପଣଙ୍କ ଚୁକ୍ତି ସଫଳତାର ସହିତ ସମ୍ପୂର୍ଣ୍ଣ ହୋଇଛି।"
+    },
+    "bengali": {
+      "title": "পেমেন্ট সম্পূর্ণ হয়েছে",
+      "body": "আপনার পেমেন্ট সফলভাবে সম্পূর্ণ হয়েছে।"
+    },
+    "malayalam": {
+      "title": "പേയ്മെന്റ് പൂർത്തിയായി",
+      "body": "നിങ്ങളുടെ പേയ്മെന്റ് വിജയകരമായി പൂർത്തിയായി."
+    },
+    "gujarati": {
+      "title": "ચુકવણી પૂર્ણ થઈ",
+      "body": "તમારી ચુકવણી સફળતાપૂર્વક પૂર્ણ થઈ છે."
+    },
+    "french": {
+      "title": "Paiement complété",
+      "body": "Votre paiement a été effectué avec succès."
+    },
+    "spanish": {
+      "title": "Pago completado",
+      "body": "Su pago se ha completado correctamente."
+    },
+    "variables": []
+  },
+  {
+    "key": "SEND_BOOKING_REQUEST_BROADCAST",
+    "english": {
+      "title": "Hurray! You got a new trip!",
+      "body": "Hurray! You got a new trip request, please accept the request."
+    },
+    "hindi": {
+      "title": "हुर्रे! आपको एक नई यात्रा मिली है!",
+      "body": "हुर्रे! आपको एक नई यात्रा का अनुरोध मिला है, कृपया अनुरोध स्वीकार या अस्वीकार करें।"
+    },
+    "kannada": {
+      "title": "ಹುರ್ರೇ! ನಿಮಗೆ ಹೊಸ ಪ್ರಯಾಣ ಬಂದಿದೆ!",
+      "body": "ಹುರ್ರೇ! ನಿಮಗೆ ಹೊಸ ಪ್ರಯಾಣ ವಿನಂತಿ ಬಂದಿದೆ, ದಯವಿಟ್ಟು ವಿನಂತಿಯನ್ನು ಸ್ವೀಕರಿಸಿ ಅಥವಾ ನಿರಾಕರಿಸಿ."
+    },
+    "tamil": {
+      "title": "ஹுர்ரே! உங்களுக்கு புதிய பயணம் கிடைத்தது!",
+      "body": "ஹுர்ரே! உங்களுக்கு புதிய பயண கோரிக்கை கிடைத்தது, தயவுசெய்து கோரிக்கையை ஏற்கவும் அல்லது நிராகரிக்கவும்."
+    },
+    "telugu": {
+      "title": "హుర్రే! మీకు కొత్త ట్రిప్ వచ్చింది!",
+      "body": "హుర్రే! మీకు కొత్త ట్రిప్ అభ్యర్థన వచ్చింది, దయచేసి అభ్యర్థనను అంగీకరించండి లేదా తిరస్కరించండి."
+    },
+    "marathi": {
+      "title": "हुर्रे! तुम्हाला नवीन ट्रिप मिळाली आहे!",
+      "body": "हुर्रे! तुम्हाला नवीन ट्रिपची विनंती मिळाली आहे, कृपया विनंती स्वीकारा किंवा नाकारा."
+    },
+    "odia": {
+      "title": "ହୁର୍ରେ! ଆପଣଙ୍କୁ ନୂଆ ଯାତ୍ରା ମିଳିଛି!",
+      "body": "ହୁର୍ରେ! ଆପଣଙ୍କୁ ନୂଆ ଯାତ୍ରା ଅନୁରୋଧ ମିଳିଛି, ଦୟାକରି ଅନୁରୋଧକୁ ଗ୍ରହଣ କରନ୍ତୁ କିମ୍ବା ପ୍ରତ୍ୟାଖ୍ୟାନ କରନ୍ତୁ।"
+    },
+    "bengali": {
+      "title": "হুর্রে! আপনি একটি নতুন ট্রিপ পেয়েছেন!",
+      "body": "হুর্রে! আপনি একটি নতুন ট্রিপ অনুরোধ পেয়েছেন, দয়া করে অনুরোধটি গ্রহণ করুন বা প্রত্যাখ্যান করুন।"
+    },
+    "malayalam": {
+      "title": "ഹുറ്റേ! നിങ്ങൾക്ക് പുതിയ റൈഡ് ലഭിച്ചു!",
+      "body": "ഹുറ്റേ! നിങ്ങൾക്ക് പുതിയ റൈഡ് അഭ്യർത്ഥന ലഭിച്ചു, ദയവായി അഭ്യർത്ഥന സ്വീകരിക്കുക അല്ലെങ്കിൽ നിരസിക്കുക."
+    },
+    "gujarati": {
+      "title": "હુર્રે! તમને નવી રાઈડ મળી છે!",
+      "body": "હુર્રે! તમને નવી રાઈડ વિનંતી મળી છે, કૃપા કરીને વિનંતી સ્વીકારો અથવા નકારો."
+    },
+    "french": {
+      "title": "Hourra ! Vous avez un nouveau voyage !",
+      "body": "Hourra ! Vous avez une nouvelle demande de voyage, veuillez accepter ou refuser la demande."
+    },
+    "spanish": {
+      "title": "¡Hurra! ¡Tiene un nuevo viaje!",
+      "body": "¡Hurra! Tiene una nueva solicitud de viaje, por favor acepte o rechace la solicitud."
+    },
+    "variables": []
+  },
+  {
+    "key": "DISPATCHER_RIDE_SCHEDULED",
+    "english": {
+      "title": "Ride Scheduled",
+      "body": "Your ride has been scheduled by the dispatcher for {{scheduled_datetime}}."
+    },
+    "hindi": {
+      "title": "यात्रा निर्धारित की गई",
+      "body": "डिस्पैचर द्वारा आपकी यात्रा {{scheduled_datetime}} के लिए निर्धारित कर दी गई है।"
+    },
+    "kannada": {
+      "title": "ಪ್ರಯಾಣ ನಿಗದಿಪಡಿಸಲಾಗಿದೆ",
+      "body": "ಡಿಸ್ಪ್ಯಾಚರ್ ನಿಂದ ನಿಮ್ಮ ಪ್ರಯಾಣವನ್ನು {{scheduled_datetime}} ಗೆ ನಿಗದಿಪಡಿಸಲಾಗಿದೆ."
+    },
+    "tamil": {
+      "title": "பயணம் திட்டமிடப்பட்டது",
+      "body": "டிஸ்பாட்சரால் உங்கள் பயணம் {{scheduled_datetime}}க்கு திட்டமிடப்பட்டுள்ளது."
+    },
+    "telugu": {
+      "title": "రైడ్ షెడ్యూల్ చేయబడింది",
+      "body": "డిస్పాచర్ ద్వారా మీ రైడ్ {{scheduled_datetime}}కి షెడ్యూల్ చేయబడింది."
+    },
+    "marathi": {
+      "title": "प्रवास निश्चित केला गेला",
+      "body": "डिस्पॅचरने तुमचा प्रवास {{scheduled_datetime}} साठी निश्चित केला आहे."
+    },
+    "odia": {
+      "title": "ଯାତ୍ରା ନିର୍ଦ୍ଧାରିତ ହୋଇଛି",
+      "body": "ଡିସପ୍ୟାଚର ଦ୍ୱାରା ଆପଣଙ୍କ ଯାତ୍ରା {{scheduled_datetime}} ପାଇଁ ନିର୍ଦ୍ଧାରିତ କରାଯାଇଛି।"
+    },
+    "bengali": {
+      "title": "যাত্রা নির্ধারিত হয়েছে",
+      "body": "ডিসপ্যাচার দ্বারা আপনার যাত্রা {{scheduled_datetime}} এর জন্য নির্ধারিত করা হয়েছে।"
+    },
+    "malayalam": {
+      "title": "യാത്ര ഷെഡ്യൂൾ ചെയ്തു",
+      "body": "ഡിസ്പാച്ചർ നിങ്ങളുടെ യാത്ര {{scheduled_datetime}}ന് ഷെഡ്യൂൾ ചെയ്തു."
+    },
+    "gujarati": {
+      "title": "રાઈડ શેડ્યુલ કરવામાં આવી છે",
+      "body": "ડિસ્પેચર દ્વારા તમારી રાઈડ {{scheduled_datetime}} માટે શેડ્યુલ કરવામાં આવી છે."
+    },
+    "french": {
+      "title": "Course programmée",
+      "body": "Votre course a été programmée par le répartiteur pour le {{scheduled_datetime}}."
+    },
+    "spanish": {
+      "title": "Viaje programado",
+      "body": "Su viaje ha sido programado por el despachador para {{scheduled_datetime}}."
+    },
+    "variables": [
+      "scheduled_datetime"
+    ]
+  },
+  {
+    "key": "BOOKING_STOP_UPDATED",
+    "english": {
+      "title": "Stop location updated",
+      "body": "The stop location has been updated. Please track the ride."
+    },
+    "hindi": {
+      "title": "स्टॉप लोकेशन अपडेट",
+      "body": "स्टॉप लोकेशन अपडेट कर दी गई है। कृपया सवारी को ट्रैक करें।"
+    },
+    "kannada": {
+      "title": "ಸ್ಟಾಪ್ ಸ್ಥಳವನ್ನು ನವೀಕರಿಸಲಾಗಿದೆ",
+      "body": "ಸ್ಟಾಪ್ ಸ್ಥಳವನ್ನು ನವೀಕರಿಸಲಾಗಿದೆ. ದಯವಿಟ್ಟು ಪ್ರಯಾಣವನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ."
+    },
+    "tamil": {
+      "title": "நிறுத்த இடம் புதுப்பிக்கப்பட்டது",
+      "body": "நிறுத்த இடம் புதுப்பிக்கப்பட்டது. பயணத்தை கண்காணிக்கவும்."
+    },
+    "telugu": {
+      "title": "స్టాప్ లొకేషన్ అప్‌డేట్ చేయబడింది",
+      "body": "స్టాప్ లొకేషన్ అప్‌డేట్ చేయబడింది. దయచేసి రైడ్‌ను ట్రాక్ చేయండి."
+    },
+    "marathi": {
+      "title": "स्टॉप लोकेशन अपडेट झाली",
+      "body": "स्टॉप लोकेशन अपडेट झाली आहे. कृपया राइड ट्रॅक करा."
+    },
+    "odia": {
+      "title": "ଷ୍ଟପ୍ ଲୋକେସନ୍ ଅପଡେଟ୍ ହୋଇଛି",
+      "body": "ଷ୍ଟପ୍ ଲୋକେସନ୍ ଅପଡେଟ୍ ହୋଇଛି। ଦୟାକରି ଯାତ୍ରାକୁ ଟ୍ରାକ୍ କରନ୍ତୁ।"
+    },
+    "bengali": {
+      "title": "স্টপ লোকেশন আপডেট করা হয়েছে",
+      "body": "স্টপ লোকেশন আপডেট করা হয়েছে। দয়া করে যাত্রাটি ট্র্যাক করুন।"
+    },
+    "malayalam": {
+      "title": "സ്റ്റോപ്പ് ലൊക്കേഷൻ അപ്ഡേറ്റ് ചെയ്തു",
+      "body": "സ്റ്റോപ്പ് ലൊക്കേഷൻ അപ്ഡേറ്റ് ചെയ്തു. ദയവായി റൈഡ് ട്രാക്ക് ചെയ്യുക."
+    },
+    "gujarati": {
+      "title": "સ્ટોપ લોકેશન અપડેટ થઈ",
+      "body": "સ્ટોપ લોકેશન અપડેટ થઈ ગઈ છે. કૃપા કરીને રાઈડ ટ્રેક કરો."
+    },
+    "french": {
+      "title": "Lieu d’arrêt mis à jour",
+      "body": "Le lieu d’arrêt a été mis à jour. Veuillez suivre la course."
+    },
+    "spanish": {
+      "title": "Ubicación de parada actualizada",
+      "body": "La ubicación de la parada ha sido actualizada. Por favor, haga seguimiento del viaje."
+    },
+    "variables": []
+  },
+  {
+    "key": "BOOKING_ACCEPTED_RIDE",
+    "english": {
+      "title": "Your Ride is Confirmed! 🚖",
+      "body": "Good news! Your driver has accepted the booking and is on the way."
+    },
+    "hindi": {
+      "title": "आपकी सवारी की पुष्टि हो गई है! 🚖",
+      "body": "अच्छी खबर! आपके ड्राइवर ने बुकिंग स्वीकार कर ली है और रास्ते में हैं।"
+    },
+    "kannada": {
+      "title": "ನಿಮ್ಮ ಪ್ರಯಾಣ ದೃಢೀಕರಣಗೊಂಡಿದೆ! 🚖",
+      "body": "ಒಳ್ಳೆಯ ಸುದ್ದಿ! ನಿಮ್ಮ ಡ್ರೈವರ್ ಬುಕಿಂಗ್ ಅನ್ನು ಸ್ವೀಕರಿಸಿದ್ದಾರೆ ಮತ್ತು ದಾರಿಯಲ್ಲಿದ್ದಾರೆ."
+    },
+    "tamil": {
+      "title": "உங்கள் பயணம் உறுதிப்படுத்தப்பட்டது! 🚖",
+      "body": "நல்ல செய்தி! உங்கள் ஓட்டுநர் புக்கிங்கை ஏற்றுக்கொண்டார் மற்றும் வழியில் உள்ளார்."
+    },
+    "telugu": {
+      "title": "మీ రైడ్ నిర్ధారణ అయింది! 🚖",
+      "body": "మంచి వార్త! మీ డ్రైవర్ బుకింగ్‌ను అంగీకరించారు మరియు దారిలో ఉన్నారు."
+    },
+    "marathi": {
+      "title": "तुमची राइड कन्फर्म झाली! 🚖",
+      "body": "छान बातमी! तुमच्या ड्रायव्हरने बुकिंग स्वीकारली आहे आणि तो मार्गावर आहे."
+    },
+    "odia": {
+      "title": "ଆପଣଙ୍କ ଯାତ୍ରା ନିଶ୍ଚିତ ହୋଇଛି! 🚖",
+      "body": "ଭଲ ଖବର! ଆପଣଙ୍କ ଡ୍ରାଇଭର ବୁକିଂ ଗ୍ରହଣ କରିଛନ୍ତି ଏବଂ ରାସ୍ତାରେ ଅଛନ୍ତି।"
+    },
+    "bengali": {
+      "title": "আপনার যাত্রা নিশ্চিত হয়েছে! 🚖",
+      "body": "ভালো খবর! আপনার ড্রাইভার বুকিং গ্রহণ করেছেন এবং পথে আছেন।"
+    },
+    "malayalam": {
+      "title": "നിങ്ങളുടെ റൈഡ് സ്ഥിരീകരിച്ചു! 🚖",
+      "body": "നല്ല വാർത്ത! നിങ്ങളുടെ ഡ്രൈവർ ബുക്കിംഗ് സ്വീകരിച്ചു, അദ്ദേഹം വഴിയിലാണ്."
+    },
+    "gujarati": {
+      "title": "તમારી રાઈડ કન્ફર્મ થઈ! 🚖",
+      "body": "સારા સમાચાર! તમારા ડ્રાઇવરે બુકિંગ સ્વીકારી લીધી છે અને તે રસ્તામાં છે."
+    },
+    "french": {
+      "title": "Votre trajet est confirmé ! 🚖",
+      "body": "Bonne nouvelle ! Votre chauffeur a accepté la réservation et est en route."
+    },
+    "spanish": {
+      "title": "¡Tu viaje está confirmado! 🚖",
+      "body": "¡Buenas noticias! Tu conductor ha aceptado la reserva y está en camino."
+    },
+    "variables": []
+  },
+  {
+    "key": "TIP_UPDATED_BY_CUSTOMER",
+    "english": {
+      "title": "Customer Updated Tip Amount",
+      "body": "The customer has updated the tip amount."
+    },
+    "hindi": {
+      "title": "ग्राहक ने टिप राशि अपडेट की",
+      "body": "ग्राहक ने टिप राशि अपडेट की है।"
+    },
+    "kannada": {
+      "title": "ಗ್ರಾಹಕರು ಟಿಪ್ ಮೊತ್ತವನ್ನು ನವೀಕರಿಸಿದ್ದಾರೆ",
+      "body": "ಗ್ರಾಹಕರು ಟಿಪ್ ಮೊತ್ತವನ್ನು ನವೀಕರಿಸಿದ್ದಾರೆ."
+    },
+    "tamil": {
+      "title": "வாடிக்கையாளர் டிப் தொகையை புதுப்பித்தார்",
+      "body": "வாடிக்கையாளர் டிப் தொகையை புதுப்பித்துள்ளார்."
+    },
+    "telugu": {
+      "title": "కస్టమర్ టిప్ మొత్తాన్ని అప్‌డేట్ చేశారు",
+      "body": "కస్టమర్ టిప్ మొత్తాన్ని అప్‌డేట్ చేశారు."
+    },
+    "marathi": {
+      "title": "ग्राहकाने टिप रक्कम अपडेट केली",
+      "body": "ग्राहकाने टिप रक्कम अपडेट केली आहे."
+    },
+    "odia": {
+      "title": "ଗ୍ରାହକ ଟିପ୍ ରାଶି ଅପଡେଟ୍ କରିଛନ୍ତି",
+      "body": "ଗ୍ରାହକ ଟିପ୍ ରାଶି ଅପଡେଟ୍ କରିଛନ୍ତି।"
+    },
+    "bengali": {
+      "title": "গ্রাহক টিপের পরিমাণ আপডেট করেছেন",
+      "body": "গ্রাহক টিপের পরিমাণ আপডেট করেছেন।"
+    },
+    "malayalam": {
+      "title": "ഗ്രാഹകൻ ടിപ്പ് തുക അപ്ഡേറ്റ് ചെയ്തു",
+      "body": "ഗ്രാഹകൻ ടിപ്പ് തുക അപ്ഡേറ്റ് ചെയ്തു."
+    },
+    "gujarati": {
+      "title": "ગ્રાહકે ટિપ રકમ અપડેટ કરી",
+      "body": "ગ્રાહકે ટિપ રકમ અપડેટ કરી છે."
+    },
+    "french": {
+      "title": "Le client a mis à jour le montant du pourboire",
+      "body": "Le client a mis à jour le montant du pourboire."
+    },
+    "spanish": {
+      "title": "El cliente ha actualizado el monto de la propina",
+      "body": "El cliente ha actualizado el monto de la propina."
+    },
+    "variables": []
+  },
+  {
+    "key": "RIDE_COMPLETED_RIDE",
+    "english": {
+      "title": "Ta Da! you are at your destination!",
+      "body": "You have reached your destination!. Please make your payment for the trip."
+    },
+    "hindi": {
+      "title": "ता दा! आप अपने गंतव्य पर पहुंच गए हैं",
+      "body": "आप अपने गंतव्य पर पहुंच गए हैं! कृपया यात्रा का भुगतान करें"
+    },
+    "kannada": {
+      "title": "ತಾ ದಾ! ನೀವು ನಿಮ್ಮ ಗಮ್ಯಸ್ಥಳಕ್ಕೆ ತಲುಪಿದ್ದೀರಿ!",
+      "body": "ನೀವು ನಿಮ್ಮ ಗಮ್ಯಸ್ಥಳಕ್ಕೆ ತಲುಪಿದ್ದೀರಿ! ದಯವಿಟ್ಟು ಪ್ರಯಾಣದ ಪಾವತಿ ಮಾಡಿ."
+    },
+    "tamil": {
+      "title": "தா தா! நீங்கள் உங்கள் இலக்கை அடைந்துவிட்டீர்கள்!",
+      "body": "நீங்கள் உங்கள் இலக்கை அடைந்துவிட்டீர்கள்! பயணத்திற்கான கட்டணத்தை செலுத்தவும்."
+    },
+    "telugu": {
+      "title": "టా డా! మీరు మీ గమ్యస్థానానికి చేరుకున్నారు!",
+      "body": "మీరు మీ గమ్యస్థానానికి చేరుకున్నారు! దయచేసి ప్రయాణం కోసం చెల్లింపు చేయండి."
+    },
+    "marathi": {
+      "title": "ता दा! तुम्ही तुमच्या गंतव्यस्थानावर पोहोचलात!",
+      "body": "तुम्ही तुमच्या गंतव्यस्थानावर पोहोचलात! कृपया प्रवासाचे पेमेंट करा."
+    },
+    "odia": {
+      "title": "ତା ଦା! ଆପଣ ଆପଣଙ୍କ ଗନ୍ତବ୍ୟସ୍ଥଳରେ ପହଞ୍ଚିଛନ୍ତି!",
+      "body": "ଆପଣ ଆପଣଙ୍କ ଗନ୍ତବ୍ୟସ୍ଥଳରେ ପହଞ୍ଚିଛନ୍ତି! ଦୟାକରି ଯାତ୍ରାର ଚୁକ୍ତି କରନ୍ତୁ।"
+    },
+    "bengali": {
+      "title": "তা দা! আপনি আপনার গন্তব্যে পৌঁছে গেছেন!",
+      "body": "আপনি আপনার গন্তব্যে পৌঁছে গেছেন! দয়া করে যাত্রার পেমেন্ট করুন।"
+    },
+    "malayalam": {
+      "title": "താ ഡാ! നിങ്ങൾ നിങ്ങളുടെ ലക്ഷ്യസ്ഥാനത്ത് എത്തി!",
+      "body": "നിങ്ങൾ നിങ്ങളുടെ ലക്ഷ്യസ്ഥാനത്ത് എത്തി! ദയവായി യാത്രയുടെ പേയ്മെന്റ് നടത്തുക."
+    },
+    "gujarati": {
+      "title": "તા દા! તમે તમારા ગંતવ્ય સ્થાને પહોંચી ગયા છો!",
+      "body": "તમે તમારા ગંતવ્ય સ્થાને પહોંચી ગયા છો! કૃપા કરીને મુસાફરીની ચુકવણી કરો."
+    },
+    "french": {
+      "title": "Ta Da ! vous êtes à votre destination !",
+      "body": "Vous êtes arrivé à votre destination ! veuillez effectuer le paiement"
+    },
+    "spanish": {
+      "title": "Ta Da! ¡ha llegado a su destino!",
+      "body": "¡Ha llegado a su destino! por favor, realice el pago del viaje"
+    },
+    "variables": []
+  },
+  {
+    "key": "BOOKING_INFO",
+    "english": {
+      "title": "Booking confirmation info",
+      "body": "Hello {{name}},\nYour Booking is Confirmed\nThanks\nUtrav Admin"
+    },
+    "hindi": {
+      "title": "बुकिंग कन्फर्मेशन जानकारी",
+      "body": "नमस्ते {{name}},\nआपकी बुकिंग कन्फर्म हो गई है\nधन्यवाद\nUtrav एडमिन"
+    },
+    "kannada": {
+      "title": "ಬುಕಿಂಗ್ ದೃಢೀಕರಣ ಮಾಹಿತಿ",
+      "body": "ಹಲೋ {{name}},\nನಿಮ್ಮ ಬುಕಿಂಗ್ ದೃಢೀಕರಣಗೊಂಡಿದೆ\nಧನ್ಯವಾದಗಳು\nUtrav ಆಡ್ಮಿನ್"
+    },
+    "tamil": {
+      "title": "புக்கிங் உறுதிப்படுத்தல் தகவல்",
+      "body": "வணக்கம் {{name}},\nஉங்கள் புக்கிங் உறுதிப்படுத்தப்பட்டது\nநன்றி\nUtrav நிர்வாகி"
+    },
+    "telugu": {
+      "title": "బుకింగ్ నిర్ధారణ సమాచారం",
+      "body": "హలో {{name}},\nమీ బుకింగ్ నిర్ధారణ అయింది\nధన్యవాదాలు\nUtrav అడ్మిన్"
+    },
+    "marathi": {
+      "title": "बुकिंग कन्फर्मेशन माहिती",
+      "body": "हॅलो {{name}},\nतुमची बुकिंग कन्फर्म झाली आहे\nधन्यवाद\nUtrav अॅडमिन"
+    },
+    "odia": {
+      "title": "ବୁକିଂ ନିଶ୍ଚିତକରଣ ସୂଚନା",
+      "body": "ହେଲୋ {{name}},\nଆପଣଙ୍କ ବୁକିଂ ନିଶ୍ଚିତ ହୋଇଛି\nଧନ୍ୟବାଦ\nUtrav ଆଡମିନ୍"
+    },
+    "bengali": {
+      "title": "বুকিং কনফার্মেশন তথ্য",
+      "body": "হ্যালো {{name}},\nআপনার বুকিং কনফার্ম হয়েছে\nধন্যবাদ\nUtrav অ্যাডমিন"
+    },
+    "malayalam": {
+      "title": "ബുക്കിംഗ് സ്ഥിരീകരണ വിവരം",
+      "body": "ഹലോ {{name}},\nനിങ്ങളുടെ ബുക്കിംഗ് സ്ഥിരീകരിക്കപ്പെട്ടു\nനന്ദി\nUtrav അഡ്മിൻ"
+    },
+    "gujarati": {
+      "title": "બુકિંગ કન્ફર્મેશન માહિતી",
+      "body": "હેલો {{name}},\nતમારી બુકિંગ કન્ફર્મ થઈ ગઈ છે\nઆભાર\nUtrav એડમિન"
+    },
+    "french": {
+      "title": "Booking confirmation info",
+      "body": "French version not added yet."
+    },
+    "spanish": {
+      "title": "Booking confirmation info",
+      "body": "Spanish version not added yet."
+    },
+    "variables": [
+      "name"
+    ]
+  }
+]

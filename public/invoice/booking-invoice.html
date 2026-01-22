@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #fff;
+      color: #111;
+      margin: 0;
+      padding: 0;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #111 0%, #333 100%);
+      color: #fff;
+      padding: 50px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .company {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .company-logo {
+      height: 50px;
+      width: 50px;
+      border-radius: 12px;
+      background: #fff;
+      padding: 4px;
+    }
+
+    .company-name {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    .invoice-title {
+      font-size: 28px;
+      font-weight: 600;
+    }
+
+    .section {
+      padding: 40px 60px;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .section-title {
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #555;
+      letter-spacing: 1px;
+      margin-bottom: 18px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      row-gap: 12px;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .info-grid div strong {
+      color: #000;
+    }
+
+    .route-details {
+      font-size: 14px;
+      line-height: 1.7;
+      color: #333;
+    }
+
+    .pricing {
+      background: #fafafa;
+      border-radius: 12px;
+      padding: 20px 25px;
+      box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.03);
+      max-width: 100%;
+    }
+
+    .pricing-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      font-size: 14px;
+    }
+
+    .pricing-row span:first-child {
+      color: #555;
+    }
+
+    .pricing-row.total {
+      font-weight: 700;
+      font-size: 16px;
+      border-top: 2px solid #000;
+      margin-top: 10px;
+      padding-top: 15px;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: #777;
+      padding: 40px 60px;
+      line-height: 1.6;
+      background: #fafafa;
+    }
+
+    .footer strong {
+      color: #000;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <div class="company">
+      <img src="https://demoprojectsbucket.sgp1.digitaloceanspaces.com/uploads/icon-192.png" class="company-logo" />
+      <div class="company-name">Utrav</div>
+    </div>
+    <div class="invoice-title">Ride Invoice</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Booking Information</div>
+    <div class="info-grid">
+      {{#if booking_id}}<div><strong>Booking ID:</strong> #{{booking_id}}</div>{{/if}}
+      {{#if created_at}}<div><strong>Date:</strong> {{created_at}}</div>{{/if}}
+      {{#if customer_name}}<div><strong>Customer:</strong> {{customer_name}}</div>{{/if}}
+      {{#if driver_name}}<div><strong>Driver:</strong> {{driver_name}}</div>{{/if}}
+      {{#if vehicle_type}}<div><strong>Vehicle:</strong> {{vehicle_type}}</div>{{/if}}
+      {{#if vehicle_number}}<div><strong>Vehicle No:</strong> {{vehicle_number}}</div>{{/if}}
+      {{#if created_by}}<div><strong>Created By:</strong> {{created_by}}</div>{{/if}}
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Route Details</div>
+    <div class="route-details">
+      {{#if pickup_address}}<strong>Pickup:</strong> {{pickup_address}}<br />{{/if}}
+      {{#each stops}}<strong>Stop {{addOne @index}}</strong>: {{this.name}}<br />{{/each}}
+      {{#if drop_address}}<strong>Dropoff:</strong> {{drop_address}}{{/if}}
+    </div>
+  </div>
+
+  {{#if parcel_details}}
+  <div class="section">
+    <div class="section-title">Parcel Details</div>
+    <div class="info-grid">
+      {{#if sender_name}}<div><strong>Sender:</strong> {{sender_name}}</div>{{/if}}
+      {{#if sender_number}}<div><strong>Sender Contact:</strong> +{{sender_country_code}} {{sender_number}}</div>{{/if}}
+      {{#if receiver_name}}<div><strong>Receiver:</strong> {{receiver_name}}</div>{{/if}}
+      {{#if receiver_number}}<div><strong>Receiver Contact:</strong> +{{receiver_country_code}} {{receiver_number}}
+      </div>{{/if}}
+      {{#if parcel_details}}<div><strong>Details:</strong> {{parcel_details}}</div>{{/if}}
+    </div>
+  </div>
+  {{/if}}
+
+  <div class="section">
+    <div class="section-title">Fare Summary</div>
+    <div class="pricing">
+      {{#if base_fee}}<div class="pricing-row"><span>Base Fee</span><span>{{currency_symbol}}{{base_fee}}</span></div>
+      {{/if}}
+      {{#if surcharge_amount}}<div class="pricing-row">
+        <span>Surcharge</span><span>{{currency_symbol}}{{surcharge_amount}}</span></div>{{/if}}
+      {{#if toll_price}}<div class="pricing-row"><span>Toll Charges</span><span>{{currency_symbol}}{{toll_price}}</span>
+      </div>{{/if}}
+      {{#if tip_driver}}<div class="pricing-row"><span>Tip</span><span>{{currency_symbol}}{{tip_driver}}</span></div>
+      {{/if}}
+      {{#if return_trip_charges}}<div class="pricing-row"><span>Return Trip
+          Charges</span><span>{{currency_symbol}}{{return_trip_charges}}</span></div>{{/if}}
+      {{#if night_stay_charges}}<div class="pricing-row"><span>Night Stay
+          Charges</span><span>{{currency_symbol}}{{night_stay_charges}}</span></div>{{/if}}
+      {{#if total_rental_hours}}<div class="pricing-row"><span>Total Rental Hours</span><span>{{total_rental_hours}}
+          hours</span></div>{{/if}}
+      {{#if total_hours}}<div class="pricing-row"><span>Total Hours Travelled</span><span>{{total_hours}} hours</span>
+      </div>{{/if}}
+      {{#if extra_hours}}<div class="pricing-row"><span>Extra Hours</span><span>{{extra_hours}} hours({{add_up_kms}}
+          kms)</span></div>{{/if}}
+      {{#if extra_hours_amount}}<div class="pricing-row"><span>Extra Hours
+          Amount</span><span>{{currency_symbol}}{{extra_hours_amount}}</span></div>{{/if}}
+      {{#if kms_limit}}<div class="pricing-row"><span>Distance Limit</span><span>{{kms_limit}} kms</span></div>{{/if}}
+      {{#if total_distance_covered}}<div class="pricing-row"><span>Total Distance
+          Travelled</span><span>{{total_distance_covered}} kms</span></div>{{/if}}
+      {{#if extra_kms}}<div class="pricing-row"><span>Extra Distance Travelled</span><span>{{extra_kms}} kms</span>
+      </div>{{/if}}
+      {{#if extra_kms_amount}}<div class="pricing-row"><span>Extra Distance
+          Amount</span><span>{{currency_symbol}}{{extra_kms_amount}}</span></div>{{/if}}
+      {{#if night_stay_charges}}<div class="pricing-row"><span>Night Stay
+          Charges</span><span>{{currency_symbol}}{{night_stay_charges}}</span></div>{{/if}}
+      {{#if stop_charges}}<div class="pricing-row"><span>Waiting
+          Charges</span><span>{{currency_symbol}}{{stop_charges}}</span></div>{{/if}}
+      {{#if insurance_fees}}<div class="pricing-row"><span>Insurance
+          Fees</span><span>{{currency_symbol}}{{insurance_fees}}</span></div>{{/if}}
+      {{#if city_fees}}<div class="pricing-row"><span>City Fees</span><span>{{currency_symbol}}{{city_fees}}</span>
+      </div>{{/if}}
+      {{#if infrastructure_fees}}<div class="pricing-row"><span>Infrastructure
+          Fees</span><span>{{currency_symbol}}{{infrastructure_fees}}</span></div>{{/if}}
+      {{#if coupon_discount}}<div class="pricing-row"><span>Coupon
+          Discount</span><span>-{{currency_symbol}}{{coupon_discount}}</span></div>{{/if}}
+      {{#if app_commission}}<div class="pricing-row"><span>Platform
+          Commission</span><span>{{currency_symbol}}{{app_commission}}</span></div>{{/if}}
+      {{#if commission_gst_amount}}<div class="pricing-row"><span>App Commission
+          GST</span><span>{{currency_symbol}}{{commission_gst_amount}}</span></div>{{/if}}
+      {{#if payout_gst_amount}}<div class="pricing-row"><span>Driver Payout
+          GST</span><span>{{currency_symbol}}{{payout_gst_amount}}</span></div>{{/if}}
+      {{#if gst}}<div class="pricing-row"><span>Total GST</span><span>-{{currency_symbol}}{{gst}}</span></div>{{/if}}
+      {{#if total_amount}}<div class="pricing-row total">
+        <span>Total</span><span>{{currency_symbol}}{{total_amount}}</span></div>{{/if}}
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Payment Details</div>
+    <div class="info-grid">
+      {{#if payment_method}}<div><strong>Method:</strong> {{payment_method}}</div>{{/if}}
+      {{#if payment_status}}<div><strong>Status:</strong> {{payment_status}}</div>{{/if}}
+    </div>
+  </div>
+
+  <div class="footer">
+    <strong>Thank you for riding with Utrav.</strong><br />
+    Support: info@henceforthsolutions.com<br />
+  </div>
+</body>
+
+</html>
