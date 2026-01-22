@@ -19,7 +19,7 @@ import { DriverEarnings } from 'src/earning/schema/driver-earnings.schema';
 import { Chats } from 'src/chat/schema/chat.schema';
 import { Connections } from 'src/chat/schema/connection.schema';
 import { Payments } from 'src/payment/schema/payment.schema';
-import { Cards } from 'src/card/schema/cards.schema';
+import { Cards } from 'src/card/schema/cards.schema'; 
 import { Wallets } from 'src/wallet/schema/wallet.schema';
 import { Banks } from 'src/bank/schema/bank.schema';
 import { Languages } from 'src/admin/schema/language.schema';
